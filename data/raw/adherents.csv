@@ -1,0 +1,301 @@
+adherent_id,pseudo,age,ville,formule,date_adhesion
+1,tour.53,31,Déville-lès-Rouen,Individuel,2025-06-23
+2,joker.jeton67,57,Rouen,Individuel,2026-04-16
+3,de35,35,Mont-Saint-Aignan,Individuel,2026-06-30
+4,meeple_brelan48,22,Rouen,Individuel,2026-03-24
+5,manche.27,33,Rouen,Famille,2025-11-20
+6,tour_16,20,Rouen,Étudiant,2026-03-07
+7,atout_99,30,Le Petit-Quevilly,Individuel,2026-06-18
+8,bluff_52,46,Rouen,Famille,2026-03-31
+9,puzzle_partie79,51,Bihorel,Famille,2026-03-21
+10,pion_35,63,Darnétal,Famille,2026-04-28
+11,domino_domino48,35,Mont-Saint-Aignan,Individuel,2025-07-14
+12,puzzle.80,53,Mont-Saint-Aignan,Famille,2025-08-06
+13,departie63,23,Rouen,Étudiant,2026-02-09
+14,partie96,20,Rouen,Famille,2025-11-16
+15,manche_23,18,Rouen,Étudiant,2026-10-11
+16,tour37,29,Rouen,Individuel,2026-03-03
+17,plateau.94,35,Mont-Saint-Aignan,Famille,2026-06-14
+18,dominotour54,20,Darnétal,Étudiant,2026-01-06
+19,plateau_50,43,Déville-lès-Rouen,Individuel,2025-10-02
+20,carte.plateau59,54,Bois-Guillaume,Individuel,2026-08-29
+21,plateau.90,28,Rouen,FAMILLE,2025-08-16
+22,joker.55,21,Rouen,Étudiant,2025-09-16
+23,de.bluff98,39,Rouen,Individuel,2026-06-27
+24,manche_puzzle35,50,Sotteville-lès-Rouen,Famille,2026-05-12
+25,tour74,38,Le Petit-Quevilly,Famille,2026-07-18
+26,joker_47,20,Bihorel,Famille,2026-03-26
+27,partie_manche24,24,Rouen,Étudiant,2026-04-08
+28,joker.puzzle26,34,Rouen,Famille,2025-06-14
+29,pion60,42,Sotteville-lès-Rouen,Individuel,2026-05-12
+30,puzzle74,,Rouen,Famille,2026-01-05
+31,plateau_de16,22,Rouen,Étudiant,2025-12-31
+32,bluff_de22,23,Bihorel,Individuel,2026-03-04
+33,puzzle_puzzle6,52,Le Petit-Quevilly,Individuel,2026-07-31
+34,puzzle_jeton12,61,sotteville-lès-rouen,Individuel,2025-12-29
+35,domino49,31,Mont-Saint-Aignan,Individuel,2025-11-21
+36,plateau.partie9,23,Rouen,Étudiant,2026-07-03
+37,brelanpuzzle51,18,Mont-Saint-Aignan,Étudiant,2026-04-09
+38,puzzle.de40,46,Mont-Saint-Aignan,Individuel,2026-05-01
+39,carte_22,27,Rouen,Individuel,2026-07-15
+40,carte_44,26,Le Petit-Quevilly,Famille,2025-06-04
+41,cartepuzzle31,39,Rouen,Famille,2026-03-18
+42,puzzle25,20,Bihorel,Individuel,2025-11-17
+43,de.tour57,25,Rouen,Famille,2025-06-12
+44,pion15,53,Darnétal,INDIVIDUEL,2026-01-09
+45,brelan_94,33,Bihorel,Individuel,2026-09-26
+46,plateauplateau29,20,Mont-Saint-Aignan,Famille,2025-06-12
+47,joker_atout18,33,Rouen,Individuel,2026-05-10
+48,meepletour87,32,Darnétal,Individuel,2025-08-29
+49,jeton.58,30,Bois-Guillaume,Individuel,2025-07-09
+50,bluffplateau58,39,Le Petit-Quevilly,INDIVIDUEL,2026-09-07
+51,bluff.8,43,Rouen,famille,2026-03-24
+52,manchebrelan59,37,Rouen,Individuel,2025-09-12
+53,plateau.55,28,Déville-lès-Rouen,Famille,2026-07-04
+54,de_31,22,Rouen,Étudiant,2025-09-09
+55,meeple_65,34,BOIS-GUILLAUME,Individuel,2025-06-22
+56,dedomino62,57,Rouen,Individuel,2025-08-31
+57,puzzle_de18,36,Rouen,Famille,2025-11-27
+58,joker.98,31,Rouen,Individuel,2025-08-12
+59,jeton_61,24,SOTTEVILLE-LÈS-ROUEN,Famille,2026-09-23
+60,pion_de71,33,Rouen,Individuel,2025-07-01
+61,jeton33,51,Rouen,Individuel,2025-06-15
+62,manchepartie15,39,Darnétal,Individuel,2025-07-18
+63,bluffdomino77,29,Déville-lès-Rouen,Famille,2026-10-13
+64,plateau.atout58,44,Déville-lès-Rouen,Individuel,2025-06-28
+65,domino17,35,Rouen,Famille,2025-11-16
+66,de.6,59,Rouen,Individuel,2025-12-19
+67,joker.13,43,Bihorel,Famille,2026-08-20
+68,pion_79,45,Bois-Guillaume,Famille,2026-09-08
+69,pion.meeple26,26,Rouen,Individuel,2025-07-03
+70,bluffmanche31,37,Sotteville-lès-Rouen,Individuel,2026-08-13
+71,carte_68,41,Sotteville-lès-Rouen,Famille,2025-09-06
+72,de_atout7,21,Darnétal,Étudiant,2026-06-24
+73,partie.30,37,Darnétal,Individuel,2025-11-03
+74,joker9,25,Rouen,Étudiant,2026-08-10
+75,brelan.manche98,46,Rouen,Famille,2025-07-16
+76,joker.27,57,Le Petit-Quevilly,Individuel,2025-10-21
+77,plateaude36,20,Rouen,Étudiant,2025-10-02
+78,bluff.97,35,Le Petit-Quevilly,Famille,2026-07-13
+79,partie_84,41,Rouen,Famille,2025-08-24
+80,manche14,51,Mont Saint Aignan,Famille,2025-09-22
+81,manche37,54,Rouen,Individuel,2026-05-23
+82,carte80,19,Sotteville-lès-Rouen,Étudiant,2026-01-11
+83,manche.atout14,22,Le Petit-Quevilly,Étudiant,2025-06-04
+84,puzzle_37,25,Bihorel,Individuel ,2025-08-04
+85,puzzle.41,18,Rouen,Étudiant,2025-07-31
+86,jokermeeple39,36,Le Petit-Quevilly,Individuel,2026-09-29
+87,de_57,60,Rouen,Individuel,2026-01-17
+88,carte13,36,Rouen,Famille,2025-09-07
+89,plateau.8,34,Rouen,Individuel,2026-06-19
+90,pion_93,42,Rouen,Famille,2026-08-12
+91,manche99,50,Rouen,Famille,2026-01-05
+92,atout.74,49,Le Petit-Quevilly ,Famille,2026-06-04
+93,bluff17,33,Darnétal,Individuel,2026-04-24
+94,pion.manche28,67,Rouen,Individuel,2026-06-13
+95,carte.domino3,51,Mont-Saint-Aignan,Individuel,2025-10-04
+96,carte.brelan5,,Bois-Guillaume,Individuel,2026-05-10
+97,brelan.31,18,Mont-Saint-Aignan,Étudiant,2026-01-30
+98,bluff_pion48,48,Rouen,Famille,2026-08-13
+99,meeplede96,51,Bois-Guillaume,Individuel,2025-07-26
+100,tour_joker67,31,Rouen,Famille,2026-01-07
+101,carte90,26,Rouen,Famille,2025-11-11
+102,pionjeton16,37,Sotteville-lès-Rouen,Individuel,2026-03-02
+103,carte.tour80,33,Rouen,Famille,2025-12-02
+104,bluff.2,54,Darnétal,Famille,2025-10-21
+105,meeple_plateau93,20,Mont-Saint-Aignan,Étudiant,2025-09-09
+106,meeple_manche36,23,SOTTEVILLE-LÈS-ROUEN,Étudiant,2026-04-28
+107,touratout24,51,Rouen,Individuel,2026-06-25
+108,carte.73,64,Rouen,Famille,2026-07-03
+109,jokercarte83,29,mont-saint-aignan,Individuel,2026-08-15
+110,manche10,39,Le Petit-Quevilly,Individuel ,2026-10-03
+111,partie_manche20,35,Le Petit-Quevilly,Individuel,2026-02-05
+112,jetonbluff99,41,Sotteville-lès-Rouen,Individuel,2026-01-18
+113,carte_plateau39,30,Rouen,Famille,2025-12-09
+114,atout_tour63,38,Le Petit-Quevilly,Individuel ,2025-06-15
+115,tour7,55,Rouen,Individuel,2026-07-15
+116,manche.48,27,Le Petit-Quevilly,Famille,2026-08-14
+117,bluff.pion3,48,Bihorel,Individuel,2026-06-01
+118,atout.jeton45,24,Sotteville-lès-Rouen,Étudiant,2025-12-21
+119,jeton35,20,Bois-Guillaume,Individuel,2026-07-21
+120,puzzle_34,50,Sotteville-lès-Rouen,Individuel,2026-07-26
+121,brelan.28,,Rouen,Famille,2026-10-20
+122,bluff_61,67,Rouen,Famille,2026-02-23
+123,plateau_5,48,Mont-Saint-Aignan,Famille,2026-10-15
+124,jeton.1,25,Sotteville-lès-Rouen,Individuel,2026-01-21
+125,de98,50,Le Petit-Quevilly,Famille,2025-07-20
+126,tour_jeton82,22,Darnétal,Étudiant,2026-05-20
+127,de.91,18,Rouen,Étudiant,2026-06-03
+128,bluff.76,53,Rouen,Famille,2026-08-10
+129,jeton_bluff80,50,Rouen,Famille,2025-08-27
+130,manche42,39,Rouen,Individuel,2026-08-14
+131,plateau42,76,Rouen,Individuel,2026-04-19
+132,meeple_brelan39,31,Déville-lès-Rouen,Individuel,2025-09-20
+133,puzzle.brelan68,49,Rouen,Individuel,2025-12-29
+134,tourde23,46,Rouen,Famille,2026-10-28
+135,domino.carte75,37,Rouen,FAMILLE,2025-12-13
+136,plateaucarte69,38,Le Petit-Quevilly,Individuel,2026-01-29
+137,plateau_23,30,Rouen,Famille,2026-08-30
+138,joker_71,67,Rouen,Individuel,2025-07-10
+139,brelancarte14,52,Mont-Saint-Aignan,Individuel,2025-09-06
+140,pion_carte28,40,Rouen,Famille,2025-08-05
+141,carte_tour51,51,Le Petit-Quevilly,Individuel,2026-02-15
+142,cartepion2,23,Mont-Saint-Aignan,Famille,2025-11-05
+143,carte_8,22,Rouen,Étudiant,2026-09-24
+144,brelan8,35,Bois-Guillaume ,Individuel,2026-07-15
+145,bluff.74,20,Rouen,Individuel,2025-10-05
+146,bluff36,20,Rouen,Famille,2025-10-03
+147,atoutpartie39,0,Rouen,Famille,2026-08-08
+148,bluff_46,41,Bois-Guillaume,famille,2025-11-11
+149,bluff_5,50,Darnétal,Individuel,2026-04-13
+150,domino.plateau76,50,Rouen,Famille,2026-08-21
+151,partie61,20,Bihorel,Étudiant,2025-09-09
+152,meeple_manche17,46,Bihorel,Famille,2026-05-16
+153,meeple.manche41,19,Le Petit-Quevilly,Étudiant,2026-02-13
+154,joker.partie65,30,Rouen,Famille,2025-11-26
+155,domino61,20,Mont-Saint-Aignan,Famille,2026-02-14
+156,de.90,20,Mont-Saint-Aignan,Individuel,2026-01-16
+157,plateau.partie34,37,Rouen,Individuel,2026-06-15
+158,bluffjeton18,42,Mont-Saint-Aignan,Individuel,2025-07-27
+159,atout_35,27,Darnétal,Individuel,2026-06-24
+160,joker_2,20,Rouen,Étudiant,2025-10-25
+161,brelanpuzzle2,142,Bihorel,Étudiant,2025-12-12
+162,pion_85,25,Bois-Guillaume,Famille,2025-10-05
+163,puzzle_atout53,26,Rouen,Étudiant,2026-09-15
+164,brelan.carte71,43,Rouen ,Individuel,2025-06-13
+165,puzzle_puzzle30,37,Rouen,Individuel,2026-10-12
+166,domino_bluff48,54,Mont-Saint-Aignan,Individuel,2026-10-24
+167,meeple39,24,Rouen,Individuel,2026-09-18
+168,joker.57,20,Sotteville-lès-Rouen,étudiant,2025-12-01
+169,plateau_18,36,Rouen,Individuel,2025-07-04
+170,plateau_pion82,68,Rouen,Individuel,2025-06-14
+171,domino.de34,51,Rouen,Individuel,2026-04-07
+172,carte.99,34,Bihorel,Famille,2026-02-05
+173,manche.24,26,Le Petit-Quevilly,Étudiant,2026-05-22
+174,dominocarte95,25,Rouen,Étudiant,2026-02-23
+175,plateau_63,30,Bois-Guillaume,Individuel,2026-05-22
+176,manche_puzzle95,54,Mont-Saint-Aignan,Individuel,2026-05-24
+177,domino_65,40,Bois-Guillaume,Famille,2026-02-02
+178,de_46,23,Rouen,Étudiant,2025-07-18
+179,manche38,23,Bois-Guillaume,Famille,2025-11-23
+180,de_8,41,Rouen,Individuel,2025-12-14
+181,joker.47,23,Darnétal,Étudiant,2026-06-29
+182,brelan.de81,50,Rouen,Individuel,2025-12-01
+183,carte_bluff14,46,Bois-Guillaume,Individuel,2026-07-30
+184,plateaupuzzle24,71,Darnétal,Individuel,2026-09-07
+185,puzzlejeton63,50,Rouen,Famille,2026-01-28
+186,tour.35,-3,Bihorel,Individuel,2026-10-23
+187,joker.15,42,Sotteville-lès-Rouen,Famille,2025-07-17
+188,demanche41,20,Rouen,Étudiant,2026-09-23
+189,jokercarte61,50,Rouen,Individuel,2026-08-14
+190,brelan_puzzle98,,Le Petit-Quevilly,Individuel,2026-10-17
+191,dominoplateau22,28,Bois-Guillaume,Individuel,2026-09-30
+192,de_partie12,20,Sotteville-lès-Rouen,Étudiant,2025-07-24
+193,pion.atout11,999,Darnétal,Individuel,2025-10-25
+194,tour_66,,Sotteville-lès-Rouen,Étudiant,2026-07-03
+195,partie_31,20,Rouen,Étudiant,2025-08-01
+196,bluff87,49,Mont-Saint-Aignan,Individuel ,2025-12-05
+197,de_61,44,Bois-Guillaume,Famille,2026-06-21
+198,brelanbrelan78,49,Rouen,individuel,2026-07-23
+199,meeple_2,48,Bois-Guillaume,Famille,2026-08-29
+200,puzzle88,34,Rouen,Individuel,2025-10-04
+201,brelan_45,40,Rouen,Famille,2025-12-09
+202,jokeratout36,21,Rouen,Étudiant,2025-07-14
+203,plateau.manche30,57,Bihorel,Famille,2026-09-21
+204,domino_tour60,25,Déville-lès-Rouen,Famille,2025-10-07
+205,tourpartie96,36,Rouen,Individuel,2025-10-02
+206,puzzle_5,46,Rouen,Individuel,2026-02-05
+207,jokercarte77,20,Rouen,Individuel,2025-06-29
+208,jeton_brelan98,41,Sotteville-lès-Rouen,Individuel,2025-10-20
+209,jetonpartie84,41,Mont-Saint-Aignan,Famille,2026-09-08
+210,partie_27,31,Rouen ,Individuel,2025-08-04
+211,domino_tour47,31,Darnétal,Famille,2026-07-24
+212,meeple85,23,Bihorel,Famille,2026-02-22
+213,carte_pion93,39,Bihorel,INDIVIDUEL,2025-12-17
+214,manche64,,Le Petit-Quevilly,Individuel,2026-02-01
+215,puzzlejoker82,43,Rouen,individuel,2026-04-09
+216,joker.manche72,52,Le Petit-Quevilly,Individuel,2026-01-07
+217,bluff_12,50,Rouen,Famille,2025-12-09
+218,domino_brelan81,59,Mont-Saint-Aignan,Individuel,2025-10-06
+219,carte.jeton37,33,Bois-Guillaume,FAMILLE,2026-03-01
+220,jeton.13,18,Sotteville-lès-Rouen,Étudiant,2026-03-30
+221,deplateau84,61,Le Petit-Quevilly,Famille,2026-08-07
+222,de_75,47,Rouen,Individuel,2026-01-26
+223,partie.32,18,Rouen,Étudiant,2026-04-25
+224,brelan.89,25,bihorel,Individuel,2025-07-02
+225,manche.puzzle41,25,Mont-Saint-Aignan,Individuel,2026-06-14
+226,dominodomino66,33,Mont-Saint-Aignan,Famille,2025-10-13
+227,de_manche76,41,Bihorel,Individuel,2026-08-17
+228,jeton.89,,Bihorel,Individuel,2025-09-13
+229,atoutpion11,40,Rouen,Famille,2026-08-06
+230,brelanpartie74,47,Bihorel,Famille,2025-10-14
+231,joker_partie69,26,Sotteville-lès-Rouen,Famille,2026-01-08
+232,plateau_29,74,Darnétal,Famille,2026-01-03
+233,partie_60,58,Déville-lès-Rouen,Individuel,2026-02-26
+234,atoutbluff49,47,Rouen,Famille,2026-10-04
+235,partie_8,52,Rouen,Individuel,2026-03-28
+236,plateau.pion60,22,Bihorel,Étudiant,2026-02-15
+237,domino_70,53,Le Petit-Quevilly,Famille,2026-04-22
+238,tour_carte50,39,Mont-Saint-Aignan,Individuel,2026-09-06
+239,pionpuzzle2,64,Rouen,Famille,2025-09-04
+240,jetonmeeple82,42,Rouen,Famille,2026-09-26
+241,tour13,57,Bihorel,Individuel,2026-08-23
+242,pion6,22,Sotteville-lès-Rouen,Étudiant,2025-08-22
+243,carte.domino9,37,Bihorel,Individuel,2026-01-28
+244,manche_tour80,35,Le Petit-Quevilly,Individuel,2025-10-05
+245,puzzle53,21,Rouen,Étudiant,2026-10-02
+246,bluff96,29,Déville-lès-Rouen,Individuel,2026-05-22
+247,brelan78,35,Sotteville-lès-Rouen,Individuel,2025-06-15
+248,brelanpuzzle58,51,Rouen,Individuel,2025-06-07
+249,puzzle.meeple97,35,Rouen,Individuel,2025-08-11
+250,plateau.jeton66,22,Bihorel,Étudiant,2026-01-29
+251,plateau.7,18,BOIS-GUILLAUME,Étudiant,2026-01-12
+252,meepletour67,24,Mont-Saint-Aignan,Étudiant,2026-10-19
+253,puzzle_de30,51,Mont-Saint-Aignan,Individuel,2026-10-24
+254,domino.43,49,Rouen,Individuel,2025-06-07
+255,tour_3,33,Darnétal,Individuel,2025-06-24
+256,domino_19,18,Mont-Saint-Aignan,Étudiant,2026-01-12
+257,bluffbluff17,34,Rouen,Famille,2025-08-04
+258,atout_6,18,Rouen,Étudiant,2025-07-02
+259,manche29,52,Bihorel,Famille,2026-06-15
+260,jokertour60,20,Mont-Saint-Aignan,Famille,2026-09-08
+261,joker_93,45,Rouen,Individuel,2026-04-15
+262,joker.manche50,26,Bihorel,Étudiant,2025-12-12
+263,brelan.30,45,Rouen,Famille,2025-10-21
+264,brelan_66,47,Déville-lès-Rouen,Famille,2025-09-13
+265,atout_27,35,Bois-Guillaume,Famille,2025-07-23
+266,partie80,49,Sotteville-lès-Rouen,Individuel,2026-09-02
+267,joker60,42,Rouen,Individuel,2025-07-27
+268,manche_19,23,Mont-Saint-Aignan,Étudiant,2025-10-06
+269,manche_joker70,59,Rouen,Individuel,2026-08-16
+270,manche.2,59,Rouen,Famille,2025-10-02
+271,jeton_65,33,Rouen,Individuel,2026-10-11
+272,carte.de8,36,Rouen,Individuel,2026-04-19
+273,pion_plateau30,32,Mont-Saint-Aignan,Individuel,2026-03-20
+274,de_15,33,Rouen,Individuel,2026-10-06
+275,brelan_52,64,Rouen,Individuel,2026-01-24
+276,manche_domino53,,Rouen,Individuel,2026-01-10
+277,bluff_85,52,Rouen,Famille,2026-06-02
+278,domino35,40,Bihorel,Individuel,2026-06-30
+279,domino_29,18,MONT-SAINT-AIGNAN,Étudiant,2025-06-25
+280,joker_60,57,Darnétal,Famille,2025-11-20
+281,plateau.82,38,Sotteville-lès-Rouen,Individuel,2026-05-20
+282,tourpartie68,32,Rouen,Famille,2026-05-05
+283,tour_4,45,Rouen,Individuel,2025-10-04
+284,brelanmanche51,51,Rouen,Individuel,2025-06-11
+285,bluff_bluff25,62,Rouen,Individuel,2026-08-31
+286,puzzle_87,28,Déville-lès-Rouen,Individuel,2025-06-13
+287,domino13,60,Le Petit-Quevilly,Famille,2026-06-20
+288,de_meeple71,61,Sotteville-lès-Rouen,Individuel,2025-12-01
+289,plateau_28,20,Mont-Saint-Aignan,Famille,2026-08-06
+290,atout_bluff20,42,Rouen,Famille,2026-05-30
+291,de_86,43,Bois-Guillaume,Individuel,2026-03-01
+292,jeton5,33,Bois-Guillaume,Individuel,2025-08-23
+293,plateau.tour91,20,Darnétal,Individuel,2026-03-02
+294,dominopartie4,21,Déville-lès-Rouen,Étudiant,2026-01-24
+295,joker_29,31,Sotteville-lès-Rouen,Famille,2026-08-21
+296,domino15,18,Rouen,Étudiant,2026-10-23
+297,partie45,24,Bihorel,Famille,2026-06-07
+298,manchetour83,39,Rouen,Individuel,2025-08-10
+299,brelan_83,32,Rouen,Famille,2025-09-19
+300,manche_13,,Rouen,Étudiant,2025-12-26
