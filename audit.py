@@ -27,27 +27,19 @@ def audit_adherents(path):
     formules_valides = ["Individuel", "Famille", "Étudiant"]
 
     for ad in adherents:
-
-        # adhérent_id
+        # Id
         identifiant = ad.get("adherent_id", "")
 
         if identifiant == "":
             anomalies["adherent_id_missing"] += 1
-        elif identifiant != identifiant.strip():
+        elif not identifiant.isdigit():
             anomalies["adherent_id_not_integer"] += 1
+        elif identifiant in ids_seen:
+            anomalies["adherent_id_duplicate"] += 1
         else:
-            try:
-                int(identifiant)
+            ids_seen.append(identifiant)
 
-                if identifiant in ids_seen:
-                    anomalies["adherent_id_duplicate"] += 1
-                else:
-                    ids_seen.append(identifiant)
-
-            except ValueError:
-                anomalies["adherent_id_not_integer"] += 1
-
-        # pseudo
+        # Pseudo
         pseudo = ad.get("pseudo", "")
 
         if pseudo == "":
@@ -57,7 +49,7 @@ def audit_adherents(path):
         else:
             pseudos_seen.append(pseudo)
 
-        # âge
+        # Âge
         age = ad.get("age", "")
 
         if age == "":
@@ -70,17 +62,16 @@ def audit_adherents(path):
 
                 if age_nombre < 0:
                     anomalies["age_negative"] += 1
-
             except ValueError:
                 anomalies["age_not_integer"] += 1
 
-        # ville
+        # Ville
         ville = ad.get("ville", "")
 
         if ville == "":
             anomalies["ville_missing"] += 1
 
-        # formule
+        # Formule
         formule = ad.get("formule", "")
 
         if formule == "":
@@ -88,7 +79,7 @@ def audit_adherents(path):
         elif formule not in formules_valides:
             anomalies["formule_invalid"] += 1
 
-        # date adhésion
+        # Date d’adhésion
         date_adhesion = ad.get("date_adhesion", "")
 
         if date_adhesion == "":
@@ -143,27 +134,19 @@ def audit_jeux(path):
     ]
 
     for jeu in jeux:
-
-        # jeu_id
+        # Id
         jeu_id = jeu.get("jeu_id", "")
 
         if jeu_id == "":
             anomalies["jeu_id_missing"] += 1
-        elif jeu_id != jeu_id.strip():
+        elif not jeu_id.isdigit():
             anomalies["jeu_id_not_integer"] += 1
+        elif jeu_id in ids_seen:
+            anomalies["jeu_id_duplicate"] += 1
         else:
-            try:
-                int(jeu_id)
+            ids_seen.append(jeu_id)
 
-                if jeu_id in ids_seen:
-                    anomalies["jeu_id_duplicate"] += 1
-                else:
-                    ids_seen.append(jeu_id)
-
-            except ValueError:
-                anomalies["jeu_id_not_integer"] += 1
-
-        # nom et éditeur
+        # Nom et éditeur
         nom = jeu.get("nom", "")
         if nom == "":
             anomalies["nom_missing"] += 1
@@ -172,20 +155,15 @@ def audit_jeux(path):
         if editeur == "":
             anomalies["editeur_missing"] += 1
 
-        # année
+        # Année
         annee = jeu.get("annee", "")
 
         if annee == "":
             anomalies["annee_missing"] += 1
-        elif annee != annee.strip() or len(annee) != 4:
+        elif len(annee) != 4 or not annee.isdigit():
             anomalies["annee_invalid"] += 1
-        else:
-            try:
-                int(annee)
-            except ValueError:
-                anomalies["annee_invalid"] += 1
 
-        # catégories
+        # Catégories
         categories = jeu.get("categories", "")
 
         if categories == "":
@@ -201,20 +179,15 @@ def audit_jeux(path):
                         anomalies["categories_invalid"] += 1
                         break
 
-        # âge minimum
+        # Âge minimum
         age_min = jeu.get("age_min", "")
 
         if age_min == "":
             anomalies["age_min_missing"] += 1
-        elif age_min != age_min.strip():
+        elif not age_min.isdigit():
             anomalies["age_min_not_integer"] += 1
-        else:
-            try:
-                int(age_min)
-            except ValueError:
-                anomalies["age_min_not_integer"] += 1
 
-        # nombre de joueurs
+        # Nombre de joueurs
         nb_joueurs = jeu.get("nb_joueurs", "")
 
         if nb_joueurs == "":
@@ -231,24 +204,18 @@ def audit_jeux(path):
 
                     if minimum < 1 or maximum < minimum:
                         anomalies["nb_joueurs_invalid"] += 1
-
                 except ValueError:
                     anomalies["nb_joueurs_invalid"] += 1
 
-        # durée partie
+        # Durée de partie
         duree_partie = jeu.get("duree_partie", "")
 
         if duree_partie == "":
             anomalies["duree_partie_missing"] += 1
-        elif duree_partie != duree_partie.strip():
+        elif not duree_partie.isdigit():
             anomalies["duree_partie_not_integer"] += 1
-        else:
-            try:
-                int(duree_partie)
-            except ValueError:
-                anomalies["duree_partie_not_integer"] += 1
 
-        # date ajout
+        # Date d’ajout
         date_ajout = jeu.get("date_ajout", "")
 
         if date_ajout == "":
@@ -284,53 +251,35 @@ def audit_emprunts(path):
     emprunt_ids_seen = []
 
     for emprunt in emprunts:
-
-        # emprunt_id
+        # Id emprunt
         emprunt_id = emprunt.get("emprunt_id", "")
 
         if emprunt_id == "":
             anomalies["emprunt_id_missing"] += 1
-        elif emprunt_id != emprunt_id.strip():
+        elif not emprunt_id.isdigit():
             anomalies["emprunt_id_not_integer"] += 1
+        elif emprunt_id in emprunt_ids_seen:
+            anomalies["emprunt_id_duplicate"] += 1
         else:
-            try:
-                int(emprunt_id)
+            emprunt_ids_seen.append(emprunt_id)
 
-                if emprunt_id in emprunt_ids_seen:
-                    anomalies["emprunt_id_duplicate"] += 1
-                else:
-                    emprunt_ids_seen.append(emprunt_id)
-
-            except ValueError:
-                anomalies["emprunt_id_not_integer"] += 1
-
-        # adhérent_id
+        # Id adhérent
         adherent_id = emprunt.get("adherent_id", "")
 
         if adherent_id == "":
             anomalies["adherent_id_missing"] += 1
-        elif adherent_id != adherent_id.strip():
+        elif not adherent_id.isdigit():
             anomalies["adherent_id_not_integer"] += 1
-        else:
-            try:
-                int(adherent_id)
-            except ValueError:
-                anomalies["adherent_id_not_integer"] += 1
 
-        # jeu_id
+        # Id jeu
         jeu_id = emprunt.get("jeu_id", "")
 
         if jeu_id == "":
             anomalies["jeu_id_missing"] += 1
-        elif jeu_id != jeu_id.strip():
+        elif not jeu_id.isdigit():
             anomalies["jeu_id_not_integer"] += 1
-        else:
-            try:
-                int(jeu_id)
-            except ValueError:
-                anomalies["jeu_id_not_integer"] += 1
 
-        # date emprunt
+        # Date d’emprunt
         date_emprunt = emprunt.get("date_emprunt", "")
         date_emprunt_obj = None
 
@@ -344,7 +293,7 @@ def audit_emprunts(path):
             except ValueError:
                 anomalies["date_emprunt_invalid"] += 1
 
-        # date retour
+        # Date de retour
         date_retour = emprunt.get("date_retour", "")
 
         if date_retour != "":
@@ -358,28 +307,19 @@ def audit_emprunts(path):
                     and date_retour_obj < date_emprunt_obj
                 ):
                     anomalies["date_retour_before_emprunt"] += 1
-
             except ValueError:
                 anomalies["date_retour_invalid"] += 1
 
-        # note
+        # Note
         note = emprunt.get("note", "")
 
         if note != "":
-            if note != note.strip():
+            if not note.isdigit():
                 anomalies["note_not_integer"] += 1
             else:
-                try:
-                    note_nombre = int(note)
+                note_nombre = int(note)
 
-                    if note_nombre < 1 or note_nombre > 5:
-                        anomalies["note_out_of_range"] += 1
-
-                except ValueError:
-                    anomalies["note_not_integer"] += 1
+                if note_nombre < 1 or note_nombre > 5:
+                    anomalies["note_out_of_range"] += 1
 
     return anomalies
-
-print(audit_adherents("data/raw/adherents.csv"))
-print(audit_jeux("data/raw/jeux.csv"))
-print(audit_emprunts("data/raw/emprunts.csv"))
