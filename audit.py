@@ -303,8 +303,8 @@ def audit_emprunts(path):
                 )
 
                 if (
-                    date_emprunt_obj is not None
-                    and date_retour_obj < date_emprunt_obj
+                        date_emprunt_obj is not None
+                        and date_retour_obj < date_emprunt_obj
                 ):
                     anomalies["date_retour_before_emprunt"] += 1
             except ValueError:
@@ -323,3 +323,5 @@ def audit_emprunts(path):
                     anomalies["note_out_of_range"] += 1
 
     return anomalies
+
+print(audit_adherents("data/raw/adherents.csv"))

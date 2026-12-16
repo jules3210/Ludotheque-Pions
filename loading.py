@@ -13,4 +13,3 @@ def read_csv(path):
         for row in reader:
             lines.append(row)
     return lines
-
