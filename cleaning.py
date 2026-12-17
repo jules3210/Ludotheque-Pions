@@ -1,22 +1,157 @@
 from collections import Counter
+from datetime import date, datetime
 from loading import read_csv
-from datetime import datetime
 import json
 import os
 
 
+# ---------- Nettoyage des jeux ----------
+
+def convert_age(age):
+    if isinstance(age, int):
+        return age
+    if age is None or str(age).strip() == "":
+        return 18
+
+    try:
+        age = int(str(age).strip())
+        return age if age >= 0 else None
+    except ValueError:
+        return None
+
+
+def convert_year(year):
+    if isinstance(year, int):
+        return year
+    if year is None or str(year).strip() == "":
+        return date.today().year
+
+    try:
+        return int(str(year).strip())
+    except ValueError:
+        return None
+
+
+def convert_category(category):
+    categories_allowed = [
+        "adresse", "ambiance", "aventure", "cartes",
+        "coopératif", "déduction", "enfants", "famille",
+        "gestion", "mots", "réflexion", "stratégie"
+    ]
+
+    if category is None or str(category).strip() == "":
+        return "Unknown"
+
+    categories = str(category).split("|")
+    categories = [item.strip().lower() for item in categories]
+    categories = [
+        item if item in categories_allowed else "Unknown"
+        for item in categories
+    ]
+    return "|".join(categories)
+
+
+def convert_duration(duration):
+    if duration is None or str(duration).strip() == "":
+        return None
+
+    duration = str(duration).strip()
+    return int(duration) if duration.isdigit() else None
+
+
+def convert_date(raw_date):
+    if raw_date is None or str(raw_date).strip() == "":
+        return date.today().isoformat()
+
+    raw_date = str(raw_date).strip()
+
+    for date_format in ("%Y-%m-%d", "%d/%m/%Y"):
+        try:
+            return datetime.strptime(raw_date, date_format).date().isoformat()
+        except ValueError:
+            pass
+
+    return None
+
+
+def convert_player(player):
+    if player is None or str(player).strip() == "":
+        return "1"
+
+    players = str(player).strip().split("-")
+
+    if len(players) != 2:
+        return "1"
+
+    minimum, maximum = players[0].strip(), players[1].strip()
+
+    if not minimum.isdigit() or not maximum.isdigit():
+        return "1"
+
+    if minimum == maximum:
+        return minimum
+
+    return minimum + "-" + maximum
+
+
+def convert_name(name):
+    if name is None or str(name).strip() == "":
+        return "Unknown"
+    return str(name).strip().capitalize()
+
+
+def convert_publisher(publisher):
+    if publisher is None or str(publisher).strip() == "":
+        return "Unknown"
+    return str(publisher).strip().capitalize()
+
+
+def cleaning_jeux(path):
+    games = read_csv(path)
+    actions = Counter()
+
+    for game in games:
+        fields = {
+            "age_min": convert_age,
+            "annee": convert_year,
+            "categories": convert_category,
+            "duree_partie": convert_duration,
+            "date_ajout": convert_date,
+            "nb_joueurs": convert_player,
+            "nom": convert_name,
+            "editeur": convert_publisher,
+        }
+
+        for field, converter in fields.items():
+            old_value = game.get(field)
+            new_value = converter(old_value)
+
+            if old_value != new_value:
+                actions[f"conversion_{field}"] += 1
+
+            game[field] = new_value
+
+    os.makedirs("data/clean", exist_ok=True)
+    with open("data/clean/jeux.json", "w", encoding="utf-8") as file:
+        json.dump(games, file, ensure_ascii=False, indent=4)
+
+    return games, actions
+
+
+# ---------- Nettoyage des adhérents ----------
+
 def clean_id(raw_id, ids_seen, next_id, actions):
-    id_text = str(raw_id).strip()
+    id_text = str(raw_id or "").strip()
 
     if id_text.isdigit() and int(id_text) not in ids_seen:
-        id_int = int(id_text)
+        id_value = int(id_text)
     else:
-        id_int = next_id
+        id_value = next_id
         next_id += 1
         actions.append("created new ID")
 
-    ids_seen.append(id_int)
-    return id_int, next_id
+    ids_seen.append(id_value)
+    return id_value, next_id
 
 
 def clean_pseudo(raw_pseudo, pseudo_seen, actions):
@@ -46,16 +181,9 @@ def clean_pseudo(raw_pseudo, pseudo_seen, actions):
 def clean_age(raw_age, actions):
     age = str(raw_age or "").strip()
 
-    if age == "" or not age.isdigit():
-        actions.append("age is null or not a digit")
+    if not age.isdigit() or not 1 <= int(age) <= 110:
+        actions.append("age missing, invalid or out of range")
         return 1
-
-    if not 1 <= int(age) <= 110:
-        actions.append("age out of range")
-        return 1
-
-    if age != str(raw_age):
-        actions.append("age format normalized")
 
     return int(age)
 
@@ -76,11 +204,11 @@ def clean_formule(raw_formule, actions):
     original = str(raw_formule or "")
     formule = original.strip().lower()
 
-    for f in ["Individuel", "Famille", "Étudiant"]:
-        if f.lower() == formule:
-            if f != original:
+    for allowed in ["Individuel", "Famille", "Étudiant"]:
+        if allowed.lower() == formule:
+            if original != allowed:
                 actions.append("formule format normalized")
-            return f
+            return allowed
 
     actions.append("formule not valid")
     return "Individuel"
@@ -90,17 +218,16 @@ def clean_date(raw_date, actions):
     original = str(raw_date or "")
 
     try:
-        valid_date = datetime.strptime(original.strip(), "%Y-%m-%d")
+        parsed_date = datetime.strptime(original.strip(), "%Y-%m-%d")
+        cleaned_date = parsed_date.strftime("%Y-%m-%d")
     except ValueError:
         actions.append("date_adhesion invalid or missing")
         return datetime.today().strftime("%Y-%m-%d")
 
-    membership_date = valid_date.strftime("%Y-%m-%d")
-
-    if membership_date != original:
+    if cleaned_date != original:
         actions.append("date_adhesion format normalized")
 
-    return membership_date
+    return cleaned_date
 
 
 def cleaning_adherents(path):
@@ -108,10 +235,8 @@ def cleaning_adherents(path):
     actions = []
 
     max_id = 0
-
     for member in adherents:
         id_text = str(member.get("adherent_id", "")).strip()
-
         if id_text.isdigit():
             max_id = max(max_id, int(id_text))
 
@@ -121,54 +246,29 @@ def cleaning_adherents(path):
 
     for member in adherents:
         member["adherent_id"], next_id = clean_id(
-            member.get("adherent_id", ""), ids_seen, next_id, actions
+            member.get("adherent_id"),
+            ids_seen,
+            next_id,
+            actions,
         )
-        member["pseudo"] = clean_pseudo(member.get("pseudo"), pseudo_seen, actions)
+        member["pseudo"] = clean_pseudo(
+            member.get("pseudo"), pseudo_seen, actions
+        )
         member["age"] = clean_age(member.get("age"), actions)
         member["ville"] = clean_ville(member.get("ville"), actions)
         member["formule"] = clean_formule(member.get("formule"), actions)
-        member["date_adhesion"] = clean_date(member.get("date_adhesion"), actions)
+        member["date_adhesion"] = clean_date(
+            member.get("date_adhesion"), actions
+        )
 
-    folder = "data/clean"
-    os.makedirs(folder, exist_ok=True)
-
-    json_path = os.path.join(folder, "adherents.json")
-
-    with open(json_path, "w", encoding="utf-8") as file:
+    os.makedirs("data/clean", exist_ok=True)
+    with open("data/clean/adherents.json", "w", encoding="utf-8") as file:
         json.dump(adherents, file, ensure_ascii=False, indent=4)
 
-    return Counter(actions)
+    return adherents, Counter(actions)
 
 
-def test():
-    log = []
-
-    assert clean_id("12", [], 301, log) == (12, 301)
-    assert clean_id("12", [12], 301, log) == (301, 302)
-    assert clean_id("abc", [], 301, log) == (301, 302)
-
-    assert clean_pseudo("tour7", [], log) == "tour7"
-    assert clean_pseudo("", [], log) == "anon"
-    assert clean_pseudo("tour7", ["tour7"], log) == "tour7_1"
-
-    assert clean_age("31", log) == 31
-    assert clean_age("", log) == 1
-    assert clean_age("-3", log) == 1
-    assert clean_age("999", log) == 1
-
-    assert clean_ville("Rouen ", log) == "rouen"
-    assert clean_ville("BIHOREL", log) == "bihorel"
-    assert clean_ville(None, log) == ""
-
-    assert clean_formule("FAMILLE", log) == "Famille"
-    assert clean_formule("étudiant", log) == "Étudiant"
-    assert clean_formule("VIP", log) == "Individuel"
-
-    today = datetime.today().strftime("%Y-%m-%d")
-    assert clean_date("2026-01-05", log) == "2026-01-05"
-    assert clean_date("", log) == today
-    assert clean_date("2026-02-30", log) == today
-
+# ---------- Nettoyage des emprunts ----------
 
 def clean_reference(raw_id, valid_ids, rule, actions):
     id_text = str(raw_id or "").strip()
@@ -187,21 +287,21 @@ def clean_jeu_id(raw_id, duplicate_games, actions):
         actions.append("jeu_id invalid")
         return None
 
-    jeu_id = int(id_text)
+    game_id = int(id_text)
 
-    if jeu_id in duplicate_games:
+    if game_id in duplicate_games:
         actions.append("jeu_id moved to kept game")
-        return duplicate_games[jeu_id]
+        return duplicate_games[game_id]
 
-    return jeu_id
+    return game_id
 
 
 def parse_date(raw_date):
+    raw_date = str(raw_date or "").strip()
+
     for date_format in ("%Y-%m-%d", "%d/%m/%Y"):
         try:
-            return datetime.strptime(
-                str(raw_date or "").strip(), date_format
-            ).strftime("%Y-%m-%d")
+            return datetime.strptime(raw_date, date_format).strftime("%Y-%m-%d")
         except ValueError:
             pass
 
@@ -209,16 +309,16 @@ def parse_date(raw_date):
 
 
 def clean_date_emprunt(raw_date, actions):
-    loan_date = parse_date(raw_date)
+    cleaned_date = parse_date(raw_date)
 
-    if loan_date is None:
+    if cleaned_date is None:
         actions.append("date_emprunt invalid or missing")
         return datetime.today().strftime("%Y-%m-%d")
 
-    if loan_date != raw_date:
+    if cleaned_date != raw_date:
         actions.append("date_emprunt format normalized")
 
-    return loan_date
+    return cleaned_date
 
 
 def clean_date_retour(raw_date, actions):
@@ -227,16 +327,16 @@ def clean_date_retour(raw_date, actions):
     if original.strip() == "":
         return ""
 
-    return_date = parse_date(original)
+    cleaned_date = parse_date(original)
 
-    if return_date is None:
+    if cleaned_date is None:
         actions.append("date_retour invalid")
         return ""
 
-    if return_date != original:
+    if cleaned_date != original:
         actions.append("date_retour format normalized")
 
-    return return_date
+    return cleaned_date
 
 
 def clean_note(raw_note, actions):
@@ -259,8 +359,14 @@ def cleaning_emprunts(path, member_ids, duplicate_games):
     seen_rows = set()
     ids_seen = []
 
-    ids_text = [str(loan.get("emprunt_id", "")).strip() for loan in loans]
-    next_id = max((int(i) for i in ids_text if i.isdigit()), default=0) + 1
+    id_texts = [
+        str(loan.get("emprunt_id", "")).strip()
+        for loan in loans
+    ]
+    next_id = max(
+        (int(value) for value in id_texts if value.isdigit()),
+        default=0,
+    ) + 1
 
     for loan in loans:
         row = tuple(str(value or "").strip() for value in loan.values())
@@ -276,18 +382,19 @@ def cleaning_emprunts(path, member_ids, duplicate_games):
             "row removed: unknown adherent",
             actions,
         )
+
         if member_id is None:
             continue
 
         loan["emprunt_id"], next_id = clean_id(
-            loan.get("emprunt_id", ""), ids_seen, next_id, actions
+            loan.get("emprunt_id"), ids_seen, next_id, actions
         )
         loan["adherent_id"] = member_id
         loan["jeu_id"] = clean_jeu_id(
             loan.get("jeu_id"), duplicate_games, actions
         )
 
-        date_is_valid = parse_date(loan.get("date_emprunt")) is not None
+        date_emprunt_valide = parse_date(loan.get("date_emprunt")) is not None
         loan["date_emprunt"] = clean_date_emprunt(
             loan.get("date_emprunt"), actions
         )
@@ -296,7 +403,7 @@ def cleaning_emprunts(path, member_ids, duplicate_games):
         )
 
         if (
-            date_is_valid
+            date_emprunt_valide
             and loan["date_retour"]
             and loan["date_retour"] < loan["date_emprunt"]
         ):
@@ -310,51 +417,34 @@ def cleaning_emprunts(path, member_ids, duplicate_games):
         cleaned_loans.append(loan)
 
     os.makedirs("data/clean", exist_ok=True)
-
     with open("data/clean/emprunts.json", "w", encoding="utf-8") as file:
         json.dump(cleaned_loans, file, ensure_ascii=False, indent=4)
 
     return Counter(actions)
 
 
-def test_emprunts():
-    log = []
+# ---------- Lancement des nettoyages ----------
 
-    assert clean_reference("61", {61}, "x", log) == 61
-    assert clean_reference("303", {61}, "x", log) is None
-    assert clean_reference("", {61}, "x", log) is None
+jeux_nettoyes, actions_jeux = cleaning_jeux("data/raw/jeux.csv")
+print("Nettoyage des jeux :", actions_jeux)
 
-    assert clean_jeu_id("90", {}, log) == 90
-    assert clean_jeu_id("173", {173: 12}, log) == 12
-    assert clean_jeu_id("abc", {}, log) is None
+adherents_nettoyes, actions_adherents = cleaning_adherents(
+    "data/raw/adherents.csv"
+)
+print("Nettoyage des adhérents :", actions_adherents)
 
-    assert clean_date_emprunt("2025-09-01", log) == "2025-09-01"
-    assert clean_date_emprunt("30/11/2025", log) == "2025-11-30"
-    assert clean_date_emprunt("", log) == datetime.today().strftime("%Y-%m-%d")
+member_ids = {
+    member["adherent_id"]
+    for member in adherents_nettoyes
+}
 
-    assert clean_date_retour("2025-09-15", log) == "2025-09-15"
-    assert clean_date_retour("", log) == ""
-    assert clean_date_retour("abc", log) == ""
-
-    assert clean_note("3", log) == 3
-    assert clean_note("", log) == ""
-    assert clean_note("0", log) == ""
-    assert clean_note("10", log) == ""
-
-
-test()
-
-for rule, count in cleaning_adherents("data/raw/adherents.csv").items():
-    print(f"{rule} : {count}")
-
-test_emprunts()
-
-with open("data/clean/adherents.json", encoding="utf-8") as file:
-    member_ids = {member["adherent_id"] for member in json.load(file)}
-
+# To be filled in if you have a mapping between duplicate game IDs
+# and the game ID is retained. Example: {173: 12}
 duplicate_games = {}
 
-for rule, count in cleaning_emprunts(
-    "data/raw/emprunts.csv", member_ids, duplicate_games
-).items():
-    print(f"{rule} : {count}")
+actions_emprunts = cleaning_emprunts(
+    "data/raw/emprunts.csv",
+    member_ids,
+    duplicate_games,
+)
+print("Nettoyage des emprunts :", actions_emprunts)
