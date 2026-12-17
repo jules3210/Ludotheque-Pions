@@ -1,0 +1,2402 @@
+[
+    {
+        "adherent_id": 1,
+        "pseudo": "tour.53",
+        "age": 31,
+        "ville": "déville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-23"
+    },
+    {
+        "adherent_id": 2,
+        "pseudo": "joker.jeton67",
+        "age": 57,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-04-16"
+    },
+    {
+        "adherent_id": 3,
+        "pseudo": "de35",
+        "age": 35,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-30"
+    },
+    {
+        "adherent_id": 4,
+        "pseudo": "meeple_brelan48",
+        "age": 22,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-03-24"
+    },
+    {
+        "adherent_id": 5,
+        "pseudo": "manche.27",
+        "age": 33,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-20"
+    },
+    {
+        "adherent_id": 6,
+        "pseudo": "tour_16",
+        "age": 20,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-03-07"
+    },
+    {
+        "adherent_id": 7,
+        "pseudo": "atout_99",
+        "age": 30,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-18"
+    },
+    {
+        "adherent_id": 8,
+        "pseudo": "bluff_52",
+        "age": 46,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-03-31"
+    },
+    {
+        "adherent_id": 9,
+        "pseudo": "puzzle_partie79",
+        "age": 51,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2026-03-21"
+    },
+    {
+        "adherent_id": 10,
+        "pseudo": "pion_35",
+        "age": 63,
+        "ville": "darnétal",
+        "formule": "Famille",
+        "date_adhesion": "2026-04-28"
+    },
+    {
+        "adherent_id": 11,
+        "pseudo": "domino_domino48",
+        "age": 35,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-14"
+    },
+    {
+        "adherent_id": 12,
+        "pseudo": "puzzle.80",
+        "age": 53,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2025-08-06"
+    },
+    {
+        "adherent_id": 13,
+        "pseudo": "departie63",
+        "age": 23,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-02-09"
+    },
+    {
+        "adherent_id": 14,
+        "pseudo": "partie96",
+        "age": 20,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-16"
+    },
+    {
+        "adherent_id": 15,
+        "pseudo": "manche_23",
+        "age": 18,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-10-11"
+    },
+    {
+        "adherent_id": 16,
+        "pseudo": "tour37",
+        "age": 29,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-03-03"
+    },
+    {
+        "adherent_id": 17,
+        "pseudo": "plateau.94",
+        "age": 35,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2026-06-14"
+    },
+    {
+        "adherent_id": 18,
+        "pseudo": "dominotour54",
+        "age": 20,
+        "ville": "darnétal",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-01-06"
+    },
+    {
+        "adherent_id": 19,
+        "pseudo": "plateau_50",
+        "age": 43,
+        "ville": "déville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-02"
+    },
+    {
+        "adherent_id": 20,
+        "pseudo": "carte.plateau59",
+        "age": 54,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2026-08-29"
+    },
+    {
+        "adherent_id": 21,
+        "pseudo": "plateau.90",
+        "age": 28,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-08-16"
+    },
+    {
+        "adherent_id": 22,
+        "pseudo": "joker.55",
+        "age": 21,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-09-16"
+    },
+    {
+        "adherent_id": 23,
+        "pseudo": "de.bluff98",
+        "age": 39,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-27"
+    },
+    {
+        "adherent_id": 24,
+        "pseudo": "manche_puzzle35",
+        "age": 50,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-05-12"
+    },
+    {
+        "adherent_id": 25,
+        "pseudo": "tour74",
+        "age": 38,
+        "ville": "le petit-quevilly",
+        "formule": "Famille",
+        "date_adhesion": "2026-07-18"
+    },
+    {
+        "adherent_id": 26,
+        "pseudo": "joker_47",
+        "age": 20,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2026-03-26"
+    },
+    {
+        "adherent_id": 27,
+        "pseudo": "partie_manche24",
+        "age": 24,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-04-08"
+    },
+    {
+        "adherent_id": 28,
+        "pseudo": "joker.puzzle26",
+        "age": 34,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-06-14"
+    },
+    {
+        "adherent_id": 29,
+        "pseudo": "pion60",
+        "age": 42,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-05-12"
+    },
+    {
+        "adherent_id": 30,
+        "pseudo": "puzzle74",
+        "age": 1,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-01-05"
+    },
+    {
+        "adherent_id": 31,
+        "pseudo": "plateau_de16",
+        "age": 22,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-12-31"
+    },
+    {
+        "adherent_id": 32,
+        "pseudo": "bluff_de22",
+        "age": 23,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2026-03-04"
+    },
+    {
+        "adherent_id": 33,
+        "pseudo": "puzzle_puzzle6",
+        "age": 52,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-07-31"
+    },
+    {
+        "adherent_id": 34,
+        "pseudo": "puzzle_jeton12",
+        "age": 61,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-12-29"
+    },
+    {
+        "adherent_id": 35,
+        "pseudo": "domino49",
+        "age": 31,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2025-11-21"
+    },
+    {
+        "adherent_id": 36,
+        "pseudo": "plateau.partie9",
+        "age": 23,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-07-03"
+    },
+    {
+        "adherent_id": 37,
+        "pseudo": "brelanpuzzle51",
+        "age": 18,
+        "ville": "mont-saint-aignan",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-04-09"
+    },
+    {
+        "adherent_id": 38,
+        "pseudo": "puzzle.de40",
+        "age": 46,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-05-01"
+    },
+    {
+        "adherent_id": 39,
+        "pseudo": "carte_22",
+        "age": 27,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-07-15"
+    },
+    {
+        "adherent_id": 40,
+        "pseudo": "carte_44",
+        "age": 26,
+        "ville": "le petit-quevilly",
+        "formule": "Famille",
+        "date_adhesion": "2025-06-04"
+    },
+    {
+        "adherent_id": 41,
+        "pseudo": "cartepuzzle31",
+        "age": 39,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-03-18"
+    },
+    {
+        "adherent_id": 42,
+        "pseudo": "puzzle25",
+        "age": 20,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2025-11-17"
+    },
+    {
+        "adherent_id": 43,
+        "pseudo": "de.tour57",
+        "age": 25,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-06-12"
+    },
+    {
+        "adherent_id": 44,
+        "pseudo": "pion15",
+        "age": 53,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-09"
+    },
+    {
+        "adherent_id": 45,
+        "pseudo": "brelan_94",
+        "age": 33,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2026-09-26"
+    },
+    {
+        "adherent_id": 46,
+        "pseudo": "plateauplateau29",
+        "age": 20,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2025-06-12"
+    },
+    {
+        "adherent_id": 47,
+        "pseudo": "joker_atout18",
+        "age": 33,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-05-10"
+    },
+    {
+        "adherent_id": 48,
+        "pseudo": "meepletour87",
+        "age": 32,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2025-08-29"
+    },
+    {
+        "adherent_id": 49,
+        "pseudo": "jeton.58",
+        "age": 30,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-09"
+    },
+    {
+        "adherent_id": 50,
+        "pseudo": "bluffplateau58",
+        "age": 39,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-09-07"
+    },
+    {
+        "adherent_id": 51,
+        "pseudo": "bluff.8",
+        "age": 43,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-03-24"
+    },
+    {
+        "adherent_id": 52,
+        "pseudo": "manchebrelan59",
+        "age": 37,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-09-12"
+    },
+    {
+        "adherent_id": 53,
+        "pseudo": "plateau.55",
+        "age": 28,
+        "ville": "déville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-07-04"
+    },
+    {
+        "adherent_id": 54,
+        "pseudo": "de_31",
+        "age": 22,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-09-09"
+    },
+    {
+        "adherent_id": 55,
+        "pseudo": "meeple_65",
+        "age": 34,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-22"
+    },
+    {
+        "adherent_id": 56,
+        "pseudo": "dedomino62",
+        "age": 57,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-08-31"
+    },
+    {
+        "adherent_id": 57,
+        "pseudo": "puzzle_de18",
+        "age": 36,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-27"
+    },
+    {
+        "adherent_id": 58,
+        "pseudo": "joker.98",
+        "age": 31,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-08-12"
+    },
+    {
+        "adherent_id": 59,
+        "pseudo": "jeton_61",
+        "age": 24,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-09-23"
+    },
+    {
+        "adherent_id": 60,
+        "pseudo": "pion_de71",
+        "age": 33,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-01"
+    },
+    {
+        "adherent_id": 61,
+        "pseudo": "jeton33",
+        "age": 51,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-15"
+    },
+    {
+        "adherent_id": 62,
+        "pseudo": "manchepartie15",
+        "age": 39,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-18"
+    },
+    {
+        "adherent_id": 63,
+        "pseudo": "bluffdomino77",
+        "age": 29,
+        "ville": "déville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-10-13"
+    },
+    {
+        "adherent_id": 64,
+        "pseudo": "plateau.atout58",
+        "age": 44,
+        "ville": "déville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-28"
+    },
+    {
+        "adherent_id": 65,
+        "pseudo": "domino17",
+        "age": 35,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-16"
+    },
+    {
+        "adherent_id": 66,
+        "pseudo": "de.6",
+        "age": 59,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-12-19"
+    },
+    {
+        "adherent_id": 67,
+        "pseudo": "joker.13",
+        "age": 43,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-20"
+    },
+    {
+        "adherent_id": 68,
+        "pseudo": "pion_79",
+        "age": 45,
+        "ville": "bois-guillaume",
+        "formule": "Famille",
+        "date_adhesion": "2026-09-08"
+    },
+    {
+        "adherent_id": 69,
+        "pseudo": "pion.meeple26",
+        "age": 26,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-03"
+    },
+    {
+        "adherent_id": 70,
+        "pseudo": "bluffmanche31",
+        "age": 37,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-08-13"
+    },
+    {
+        "adherent_id": 71,
+        "pseudo": "carte_68",
+        "age": 41,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-09-06"
+    },
+    {
+        "adherent_id": 72,
+        "pseudo": "de_atout7",
+        "age": 21,
+        "ville": "darnétal",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-06-24"
+    },
+    {
+        "adherent_id": 73,
+        "pseudo": "partie.30",
+        "age": 37,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2025-11-03"
+    },
+    {
+        "adherent_id": 74,
+        "pseudo": "joker9",
+        "age": 25,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-08-10"
+    },
+    {
+        "adherent_id": 75,
+        "pseudo": "brelan.manche98",
+        "age": 46,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-07-16"
+    },
+    {
+        "adherent_id": 76,
+        "pseudo": "joker.27",
+        "age": 57,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-21"
+    },
+    {
+        "adherent_id": 77,
+        "pseudo": "plateaude36",
+        "age": 20,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-10-02"
+    },
+    {
+        "adherent_id": 78,
+        "pseudo": "bluff.97",
+        "age": 35,
+        "ville": "le petit-quevilly",
+        "formule": "Famille",
+        "date_adhesion": "2026-07-13"
+    },
+    {
+        "adherent_id": 79,
+        "pseudo": "partie_84",
+        "age": 41,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-08-24"
+    },
+    {
+        "adherent_id": 80,
+        "pseudo": "manche14",
+        "age": 51,
+        "ville": "mont saint aignan",
+        "formule": "Famille",
+        "date_adhesion": "2025-09-22"
+    },
+    {
+        "adherent_id": 81,
+        "pseudo": "manche37",
+        "age": 54,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-05-23"
+    },
+    {
+        "adherent_id": 82,
+        "pseudo": "carte80",
+        "age": 19,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-01-11"
+    },
+    {
+        "adherent_id": 83,
+        "pseudo": "manche.atout14",
+        "age": 22,
+        "ville": "le petit-quevilly",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-06-04"
+    },
+    {
+        "adherent_id": 84,
+        "pseudo": "puzzle_37",
+        "age": 25,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2025-08-04"
+    },
+    {
+        "adherent_id": 85,
+        "pseudo": "puzzle.41",
+        "age": 18,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-07-31"
+    },
+    {
+        "adherent_id": 86,
+        "pseudo": "jokermeeple39",
+        "age": 36,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-09-29"
+    },
+    {
+        "adherent_id": 87,
+        "pseudo": "de_57",
+        "age": 60,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-17"
+    },
+    {
+        "adherent_id": 88,
+        "pseudo": "carte13",
+        "age": 36,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-09-07"
+    },
+    {
+        "adherent_id": 89,
+        "pseudo": "plateau.8",
+        "age": 34,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-19"
+    },
+    {
+        "adherent_id": 90,
+        "pseudo": "pion_93",
+        "age": 42,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-12"
+    },
+    {
+        "adherent_id": 91,
+        "pseudo": "manche99",
+        "age": 50,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-01-05"
+    },
+    {
+        "adherent_id": 92,
+        "pseudo": "atout.74",
+        "age": 49,
+        "ville": "le petit-quevilly",
+        "formule": "Famille",
+        "date_adhesion": "2026-06-04"
+    },
+    {
+        "adherent_id": 93,
+        "pseudo": "bluff17",
+        "age": 33,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2026-04-24"
+    },
+    {
+        "adherent_id": 94,
+        "pseudo": "pion.manche28",
+        "age": 67,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-13"
+    },
+    {
+        "adherent_id": 95,
+        "pseudo": "carte.domino3",
+        "age": 51,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-04"
+    },
+    {
+        "adherent_id": 96,
+        "pseudo": "carte.brelan5",
+        "age": 1,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2026-05-10"
+    },
+    {
+        "adherent_id": 97,
+        "pseudo": "brelan.31",
+        "age": 18,
+        "ville": "mont-saint-aignan",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-01-30"
+    },
+    {
+        "adherent_id": 98,
+        "pseudo": "bluff_pion48",
+        "age": 48,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-13"
+    },
+    {
+        "adherent_id": 99,
+        "pseudo": "meeplede96",
+        "age": 51,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-26"
+    },
+    {
+        "adherent_id": 100,
+        "pseudo": "tour_joker67",
+        "age": 31,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-01-07"
+    },
+    {
+        "adherent_id": 101,
+        "pseudo": "carte90",
+        "age": 26,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-11"
+    },
+    {
+        "adherent_id": 102,
+        "pseudo": "pionjeton16",
+        "age": 37,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-03-02"
+    },
+    {
+        "adherent_id": 103,
+        "pseudo": "carte.tour80",
+        "age": 33,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-12-02"
+    },
+    {
+        "adherent_id": 104,
+        "pseudo": "bluff.2",
+        "age": 54,
+        "ville": "darnétal",
+        "formule": "Famille",
+        "date_adhesion": "2025-10-21"
+    },
+    {
+        "adherent_id": 105,
+        "pseudo": "meeple_plateau93",
+        "age": 20,
+        "ville": "mont-saint-aignan",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-09-09"
+    },
+    {
+        "adherent_id": 106,
+        "pseudo": "meeple_manche36",
+        "age": 23,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-04-28"
+    },
+    {
+        "adherent_id": 107,
+        "pseudo": "touratout24",
+        "age": 51,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-25"
+    },
+    {
+        "adherent_id": 108,
+        "pseudo": "carte.73",
+        "age": 64,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-07-03"
+    },
+    {
+        "adherent_id": 109,
+        "pseudo": "jokercarte83",
+        "age": 29,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-08-15"
+    },
+    {
+        "adherent_id": 110,
+        "pseudo": "manche10",
+        "age": 39,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-10-03"
+    },
+    {
+        "adherent_id": 111,
+        "pseudo": "partie_manche20",
+        "age": 35,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-02-05"
+    },
+    {
+        "adherent_id": 112,
+        "pseudo": "jetonbluff99",
+        "age": 41,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-18"
+    },
+    {
+        "adherent_id": 113,
+        "pseudo": "carte_plateau39",
+        "age": 30,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-12-09"
+    },
+    {
+        "adherent_id": 114,
+        "pseudo": "atout_tour63",
+        "age": 38,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-15"
+    },
+    {
+        "adherent_id": 115,
+        "pseudo": "tour7",
+        "age": 55,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-07-15"
+    },
+    {
+        "adherent_id": 116,
+        "pseudo": "manche.48",
+        "age": 27,
+        "ville": "le petit-quevilly",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-14"
+    },
+    {
+        "adherent_id": 117,
+        "pseudo": "bluff.pion3",
+        "age": 48,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-01"
+    },
+    {
+        "adherent_id": 118,
+        "pseudo": "atout.jeton45",
+        "age": 24,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-12-21"
+    },
+    {
+        "adherent_id": 119,
+        "pseudo": "jeton35",
+        "age": 20,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2026-07-21"
+    },
+    {
+        "adherent_id": 120,
+        "pseudo": "puzzle_34",
+        "age": 50,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-07-26"
+    },
+    {
+        "adherent_id": 121,
+        "pseudo": "brelan.28",
+        "age": 1,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-10-20"
+    },
+    {
+        "adherent_id": 122,
+        "pseudo": "bluff_61",
+        "age": 67,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-02-23"
+    },
+    {
+        "adherent_id": 123,
+        "pseudo": "plateau_5",
+        "age": 48,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2026-10-15"
+    },
+    {
+        "adherent_id": 124,
+        "pseudo": "jeton.1",
+        "age": 25,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-21"
+    },
+    {
+        "adherent_id": 125,
+        "pseudo": "de98",
+        "age": 50,
+        "ville": "le petit-quevilly",
+        "formule": "Famille",
+        "date_adhesion": "2025-07-20"
+    },
+    {
+        "adherent_id": 126,
+        "pseudo": "tour_jeton82",
+        "age": 22,
+        "ville": "darnétal",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-05-20"
+    },
+    {
+        "adherent_id": 127,
+        "pseudo": "de.91",
+        "age": 18,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-06-03"
+    },
+    {
+        "adherent_id": 128,
+        "pseudo": "bluff.76",
+        "age": 53,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-10"
+    },
+    {
+        "adherent_id": 129,
+        "pseudo": "jeton_bluff80",
+        "age": 50,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-08-27"
+    },
+    {
+        "adherent_id": 130,
+        "pseudo": "manche42",
+        "age": 39,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-08-14"
+    },
+    {
+        "adherent_id": 131,
+        "pseudo": "plateau42",
+        "age": 76,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-04-19"
+    },
+    {
+        "adherent_id": 132,
+        "pseudo": "meeple_brelan39",
+        "age": 31,
+        "ville": "déville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-09-20"
+    },
+    {
+        "adherent_id": 133,
+        "pseudo": "puzzle.brelan68",
+        "age": 49,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-12-29"
+    },
+    {
+        "adherent_id": 134,
+        "pseudo": "tourde23",
+        "age": 46,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-10-28"
+    },
+    {
+        "adherent_id": 135,
+        "pseudo": "domino.carte75",
+        "age": 37,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-12-13"
+    },
+    {
+        "adherent_id": 136,
+        "pseudo": "plateaucarte69",
+        "age": 38,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-29"
+    },
+    {
+        "adherent_id": 137,
+        "pseudo": "plateau_23",
+        "age": 30,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-30"
+    },
+    {
+        "adherent_id": 138,
+        "pseudo": "joker_71",
+        "age": 67,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-10"
+    },
+    {
+        "adherent_id": 139,
+        "pseudo": "brelancarte14",
+        "age": 52,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2025-09-06"
+    },
+    {
+        "adherent_id": 140,
+        "pseudo": "pion_carte28",
+        "age": 40,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-08-05"
+    },
+    {
+        "adherent_id": 141,
+        "pseudo": "carte_tour51",
+        "age": 51,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-02-15"
+    },
+    {
+        "adherent_id": 142,
+        "pseudo": "cartepion2",
+        "age": 23,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-05"
+    },
+    {
+        "adherent_id": 143,
+        "pseudo": "carte_8",
+        "age": 22,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-09-24"
+    },
+    {
+        "adherent_id": 144,
+        "pseudo": "brelan8",
+        "age": 35,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2026-07-15"
+    },
+    {
+        "adherent_id": 145,
+        "pseudo": "bluff.74",
+        "age": 20,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-05"
+    },
+    {
+        "adherent_id": 146,
+        "pseudo": "bluff36",
+        "age": 20,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-10-03"
+    },
+    {
+        "adherent_id": 147,
+        "pseudo": "atoutpartie39",
+        "age": 1,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-08"
+    },
+    {
+        "adherent_id": 148,
+        "pseudo": "bluff_46",
+        "age": 41,
+        "ville": "bois-guillaume",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-11"
+    },
+    {
+        "adherent_id": 149,
+        "pseudo": "bluff_5",
+        "age": 50,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2026-04-13"
+    },
+    {
+        "adherent_id": 150,
+        "pseudo": "domino.plateau76",
+        "age": 50,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-21"
+    },
+    {
+        "adherent_id": 151,
+        "pseudo": "partie61",
+        "age": 20,
+        "ville": "bihorel",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-09-09"
+    },
+    {
+        "adherent_id": 152,
+        "pseudo": "meeple_manche17",
+        "age": 46,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2026-05-16"
+    },
+    {
+        "adherent_id": 153,
+        "pseudo": "meeple.manche41",
+        "age": 19,
+        "ville": "le petit-quevilly",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-02-13"
+    },
+    {
+        "adherent_id": 154,
+        "pseudo": "joker.partie65",
+        "age": 30,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-26"
+    },
+    {
+        "adherent_id": 155,
+        "pseudo": "domino61",
+        "age": 20,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2026-02-14"
+    },
+    {
+        "adherent_id": 156,
+        "pseudo": "de.90",
+        "age": 20,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-16"
+    },
+    {
+        "adherent_id": 157,
+        "pseudo": "plateau.partie34",
+        "age": 37,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-15"
+    },
+    {
+        "adherent_id": 158,
+        "pseudo": "bluffjeton18",
+        "age": 42,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-27"
+    },
+    {
+        "adherent_id": 159,
+        "pseudo": "atout_35",
+        "age": 27,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-24"
+    },
+    {
+        "adherent_id": 160,
+        "pseudo": "joker_2",
+        "age": 20,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-10-25"
+    },
+    {
+        "adherent_id": 161,
+        "pseudo": "brelanpuzzle2",
+        "age": 1,
+        "ville": "bihorel",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-12-12"
+    },
+    {
+        "adherent_id": 162,
+        "pseudo": "pion_85",
+        "age": 25,
+        "ville": "bois-guillaume",
+        "formule": "Famille",
+        "date_adhesion": "2025-10-05"
+    },
+    {
+        "adherent_id": 163,
+        "pseudo": "puzzle_atout53",
+        "age": 26,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-09-15"
+    },
+    {
+        "adherent_id": 164,
+        "pseudo": "brelan.carte71",
+        "age": 43,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-13"
+    },
+    {
+        "adherent_id": 165,
+        "pseudo": "puzzle_puzzle30",
+        "age": 37,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-10-12"
+    },
+    {
+        "adherent_id": 166,
+        "pseudo": "domino_bluff48",
+        "age": 54,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-10-24"
+    },
+    {
+        "adherent_id": 167,
+        "pseudo": "meeple39",
+        "age": 24,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-09-18"
+    },
+    {
+        "adherent_id": 168,
+        "pseudo": "joker.57",
+        "age": 20,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-12-01"
+    },
+    {
+        "adherent_id": 169,
+        "pseudo": "plateau_18",
+        "age": 36,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-04"
+    },
+    {
+        "adherent_id": 170,
+        "pseudo": "plateau_pion82",
+        "age": 68,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-14"
+    },
+    {
+        "adherent_id": 171,
+        "pseudo": "domino.de34",
+        "age": 51,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-04-07"
+    },
+    {
+        "adherent_id": 172,
+        "pseudo": "carte.99",
+        "age": 34,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2026-02-05"
+    },
+    {
+        "adherent_id": 173,
+        "pseudo": "manche.24",
+        "age": 26,
+        "ville": "le petit-quevilly",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-05-22"
+    },
+    {
+        "adherent_id": 174,
+        "pseudo": "dominocarte95",
+        "age": 25,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-02-23"
+    },
+    {
+        "adherent_id": 175,
+        "pseudo": "plateau_63",
+        "age": 30,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2026-05-22"
+    },
+    {
+        "adherent_id": 176,
+        "pseudo": "manche_puzzle95",
+        "age": 54,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-05-24"
+    },
+    {
+        "adherent_id": 177,
+        "pseudo": "domino_65",
+        "age": 40,
+        "ville": "bois-guillaume",
+        "formule": "Famille",
+        "date_adhesion": "2026-02-02"
+    },
+    {
+        "adherent_id": 178,
+        "pseudo": "de_46",
+        "age": 23,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-07-18"
+    },
+    {
+        "adherent_id": 179,
+        "pseudo": "manche38",
+        "age": 23,
+        "ville": "bois-guillaume",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-23"
+    },
+    {
+        "adherent_id": 180,
+        "pseudo": "de_8",
+        "age": 41,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-12-14"
+    },
+    {
+        "adherent_id": 181,
+        "pseudo": "joker.47",
+        "age": 23,
+        "ville": "darnétal",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-06-29"
+    },
+    {
+        "adherent_id": 182,
+        "pseudo": "brelan.de81",
+        "age": 50,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-12-01"
+    },
+    {
+        "adherent_id": 183,
+        "pseudo": "carte_bluff14",
+        "age": 46,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2026-07-30"
+    },
+    {
+        "adherent_id": 184,
+        "pseudo": "plateaupuzzle24",
+        "age": 71,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2026-09-07"
+    },
+    {
+        "adherent_id": 185,
+        "pseudo": "puzzlejeton63",
+        "age": 50,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-01-28"
+    },
+    {
+        "adherent_id": 186,
+        "pseudo": "tour.35",
+        "age": 1,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2026-10-23"
+    },
+    {
+        "adherent_id": 187,
+        "pseudo": "joker.15",
+        "age": 42,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-07-17"
+    },
+    {
+        "adherent_id": 188,
+        "pseudo": "demanche41",
+        "age": 20,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-09-23"
+    },
+    {
+        "adherent_id": 189,
+        "pseudo": "jokercarte61",
+        "age": 50,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-08-14"
+    },
+    {
+        "adherent_id": 190,
+        "pseudo": "brelan_puzzle98",
+        "age": 1,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-10-17"
+    },
+    {
+        "adherent_id": 191,
+        "pseudo": "dominoplateau22",
+        "age": 28,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2026-09-30"
+    },
+    {
+        "adherent_id": 192,
+        "pseudo": "de_partie12",
+        "age": 20,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-07-24"
+    },
+    {
+        "adherent_id": 193,
+        "pseudo": "pion.atout11",
+        "age": 1,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-25"
+    },
+    {
+        "adherent_id": 194,
+        "pseudo": "tour_66",
+        "age": 1,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-07-03"
+    },
+    {
+        "adherent_id": 195,
+        "pseudo": "partie_31",
+        "age": 20,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-08-01"
+    },
+    {
+        "adherent_id": 196,
+        "pseudo": "bluff87",
+        "age": 49,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2025-12-05"
+    },
+    {
+        "adherent_id": 197,
+        "pseudo": "de_61",
+        "age": 44,
+        "ville": "bois-guillaume",
+        "formule": "Famille",
+        "date_adhesion": "2026-06-21"
+    },
+    {
+        "adherent_id": 198,
+        "pseudo": "brelanbrelan78",
+        "age": 49,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-07-23"
+    },
+    {
+        "adherent_id": 199,
+        "pseudo": "meeple_2",
+        "age": 48,
+        "ville": "bois-guillaume",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-29"
+    },
+    {
+        "adherent_id": 200,
+        "pseudo": "puzzle88",
+        "age": 34,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-04"
+    },
+    {
+        "adherent_id": 201,
+        "pseudo": "brelan_45",
+        "age": 40,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-12-09"
+    },
+    {
+        "adherent_id": 202,
+        "pseudo": "jokeratout36",
+        "age": 21,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-07-14"
+    },
+    {
+        "adherent_id": 203,
+        "pseudo": "plateau.manche30",
+        "age": 57,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2026-09-21"
+    },
+    {
+        "adherent_id": 204,
+        "pseudo": "domino_tour60",
+        "age": 25,
+        "ville": "déville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-10-07"
+    },
+    {
+        "adherent_id": 205,
+        "pseudo": "tourpartie96",
+        "age": 36,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-02"
+    },
+    {
+        "adherent_id": 206,
+        "pseudo": "puzzle_5",
+        "age": 46,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-02-05"
+    },
+    {
+        "adherent_id": 207,
+        "pseudo": "jokercarte77",
+        "age": 20,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-29"
+    },
+    {
+        "adherent_id": 208,
+        "pseudo": "jeton_brelan98",
+        "age": 41,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-20"
+    },
+    {
+        "adherent_id": 209,
+        "pseudo": "jetonpartie84",
+        "age": 41,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2026-09-08"
+    },
+    {
+        "adherent_id": 210,
+        "pseudo": "partie_27",
+        "age": 31,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-08-04"
+    },
+    {
+        "adherent_id": 211,
+        "pseudo": "domino_tour47",
+        "age": 31,
+        "ville": "darnétal",
+        "formule": "Famille",
+        "date_adhesion": "2026-07-24"
+    },
+    {
+        "adherent_id": 212,
+        "pseudo": "meeple85",
+        "age": 23,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2026-02-22"
+    },
+    {
+        "adherent_id": 213,
+        "pseudo": "carte_pion93",
+        "age": 39,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2025-12-17"
+    },
+    {
+        "adherent_id": 214,
+        "pseudo": "manche64",
+        "age": 1,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-02-01"
+    },
+    {
+        "adherent_id": 215,
+        "pseudo": "puzzlejoker82",
+        "age": 43,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-04-09"
+    },
+    {
+        "adherent_id": 216,
+        "pseudo": "joker.manche72",
+        "age": 52,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-07"
+    },
+    {
+        "adherent_id": 217,
+        "pseudo": "bluff_12",
+        "age": 50,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-12-09"
+    },
+    {
+        "adherent_id": 218,
+        "pseudo": "domino_brelan81",
+        "age": 59,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-06"
+    },
+    {
+        "adherent_id": 219,
+        "pseudo": "carte.jeton37",
+        "age": 33,
+        "ville": "bois-guillaume",
+        "formule": "Famille",
+        "date_adhesion": "2026-03-01"
+    },
+    {
+        "adherent_id": 220,
+        "pseudo": "jeton.13",
+        "age": 18,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-03-30"
+    },
+    {
+        "adherent_id": 221,
+        "pseudo": "deplateau84",
+        "age": 61,
+        "ville": "le petit-quevilly",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-07"
+    },
+    {
+        "adherent_id": 222,
+        "pseudo": "de_75",
+        "age": 47,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-26"
+    },
+    {
+        "adherent_id": 223,
+        "pseudo": "partie.32",
+        "age": 18,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-04-25"
+    },
+    {
+        "adherent_id": 224,
+        "pseudo": "brelan.89",
+        "age": 25,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-02"
+    },
+    {
+        "adherent_id": 225,
+        "pseudo": "manche.puzzle41",
+        "age": 25,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-14"
+    },
+    {
+        "adherent_id": 226,
+        "pseudo": "dominodomino66",
+        "age": 33,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2025-10-13"
+    },
+    {
+        "adherent_id": 227,
+        "pseudo": "de_manche76",
+        "age": 41,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2026-08-17"
+    },
+    {
+        "adherent_id": 228,
+        "pseudo": "jeton.89",
+        "age": 1,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2025-09-13"
+    },
+    {
+        "adherent_id": 229,
+        "pseudo": "atoutpion11",
+        "age": 40,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-06"
+    },
+    {
+        "adherent_id": 230,
+        "pseudo": "brelanpartie74",
+        "age": 47,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2025-10-14"
+    },
+    {
+        "adherent_id": 231,
+        "pseudo": "joker_partie69",
+        "age": 26,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-01-08"
+    },
+    {
+        "adherent_id": 232,
+        "pseudo": "plateau_29",
+        "age": 74,
+        "ville": "darnétal",
+        "formule": "Famille",
+        "date_adhesion": "2026-01-03"
+    },
+    {
+        "adherent_id": 233,
+        "pseudo": "partie_60",
+        "age": 58,
+        "ville": "déville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-02-26"
+    },
+    {
+        "adherent_id": 234,
+        "pseudo": "atoutbluff49",
+        "age": 47,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-10-04"
+    },
+    {
+        "adherent_id": 235,
+        "pseudo": "partie_8",
+        "age": 52,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-03-28"
+    },
+    {
+        "adherent_id": 236,
+        "pseudo": "plateau.pion60",
+        "age": 22,
+        "ville": "bihorel",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-02-15"
+    },
+    {
+        "adherent_id": 237,
+        "pseudo": "domino_70",
+        "age": 53,
+        "ville": "le petit-quevilly",
+        "formule": "Famille",
+        "date_adhesion": "2026-04-22"
+    },
+    {
+        "adherent_id": 238,
+        "pseudo": "tour_carte50",
+        "age": 39,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-09-06"
+    },
+    {
+        "adherent_id": 239,
+        "pseudo": "pionpuzzle2",
+        "age": 64,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-09-04"
+    },
+    {
+        "adherent_id": 240,
+        "pseudo": "jetonmeeple82",
+        "age": 42,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-09-26"
+    },
+    {
+        "adherent_id": 241,
+        "pseudo": "tour13",
+        "age": 57,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2026-08-23"
+    },
+    {
+        "adherent_id": 242,
+        "pseudo": "pion6",
+        "age": 22,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-08-22"
+    },
+    {
+        "adherent_id": 243,
+        "pseudo": "carte.domino9",
+        "age": 37,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-28"
+    },
+    {
+        "adherent_id": 244,
+        "pseudo": "manche_tour80",
+        "age": 35,
+        "ville": "le petit-quevilly",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-05"
+    },
+    {
+        "adherent_id": 245,
+        "pseudo": "puzzle53",
+        "age": 21,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-10-02"
+    },
+    {
+        "adherent_id": 246,
+        "pseudo": "bluff96",
+        "age": 29,
+        "ville": "déville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-05-22"
+    },
+    {
+        "adherent_id": 247,
+        "pseudo": "brelan78",
+        "age": 35,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-15"
+    },
+    {
+        "adherent_id": 248,
+        "pseudo": "brelanpuzzle58",
+        "age": 51,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-07"
+    },
+    {
+        "adherent_id": 249,
+        "pseudo": "puzzle.meeple97",
+        "age": 35,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-08-11"
+    },
+    {
+        "adherent_id": 250,
+        "pseudo": "plateau.jeton66",
+        "age": 22,
+        "ville": "bihorel",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-01-29"
+    },
+    {
+        "adherent_id": 251,
+        "pseudo": "plateau.7",
+        "age": 18,
+        "ville": "bois-guillaume",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-01-12"
+    },
+    {
+        "adherent_id": 252,
+        "pseudo": "meepletour67",
+        "age": 24,
+        "ville": "mont-saint-aignan",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-10-19"
+    },
+    {
+        "adherent_id": 253,
+        "pseudo": "puzzle_de30",
+        "age": 51,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-10-24"
+    },
+    {
+        "adherent_id": 254,
+        "pseudo": "domino.43",
+        "age": 49,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-07"
+    },
+    {
+        "adherent_id": 255,
+        "pseudo": "tour_3",
+        "age": 33,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-24"
+    },
+    {
+        "adherent_id": 256,
+        "pseudo": "domino_19",
+        "age": 18,
+        "ville": "mont-saint-aignan",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-01-12"
+    },
+    {
+        "adherent_id": 257,
+        "pseudo": "bluffbluff17",
+        "age": 34,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-08-04"
+    },
+    {
+        "adherent_id": 258,
+        "pseudo": "atout_6",
+        "age": 18,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-07-02"
+    },
+    {
+        "adherent_id": 259,
+        "pseudo": "manche29",
+        "age": 52,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2026-06-15"
+    },
+    {
+        "adherent_id": 260,
+        "pseudo": "jokertour60",
+        "age": 20,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2026-09-08"
+    },
+    {
+        "adherent_id": 261,
+        "pseudo": "joker_93",
+        "age": 45,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-04-15"
+    },
+    {
+        "adherent_id": 262,
+        "pseudo": "joker.manche50",
+        "age": 26,
+        "ville": "bihorel",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-12-12"
+    },
+    {
+        "adherent_id": 263,
+        "pseudo": "brelan.30",
+        "age": 45,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-10-21"
+    },
+    {
+        "adherent_id": 264,
+        "pseudo": "brelan_66",
+        "age": 47,
+        "ville": "déville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-09-13"
+    },
+    {
+        "adherent_id": 265,
+        "pseudo": "atout_27",
+        "age": 35,
+        "ville": "bois-guillaume",
+        "formule": "Famille",
+        "date_adhesion": "2025-07-23"
+    },
+    {
+        "adherent_id": 266,
+        "pseudo": "partie80",
+        "age": 49,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-09-02"
+    },
+    {
+        "adherent_id": 267,
+        "pseudo": "joker60",
+        "age": 42,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-07-27"
+    },
+    {
+        "adherent_id": 268,
+        "pseudo": "manche_19",
+        "age": 23,
+        "ville": "mont-saint-aignan",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-10-06"
+    },
+    {
+        "adherent_id": 269,
+        "pseudo": "manche_joker70",
+        "age": 59,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-08-16"
+    },
+    {
+        "adherent_id": 270,
+        "pseudo": "manche.2",
+        "age": 59,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-10-02"
+    },
+    {
+        "adherent_id": 271,
+        "pseudo": "jeton_65",
+        "age": 33,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-10-11"
+    },
+    {
+        "adherent_id": 272,
+        "pseudo": "carte.de8",
+        "age": 36,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-04-19"
+    },
+    {
+        "adherent_id": 273,
+        "pseudo": "pion_plateau30",
+        "age": 32,
+        "ville": "mont-saint-aignan",
+        "formule": "Individuel",
+        "date_adhesion": "2026-03-20"
+    },
+    {
+        "adherent_id": 274,
+        "pseudo": "de_15",
+        "age": 33,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-10-06"
+    },
+    {
+        "adherent_id": 275,
+        "pseudo": "brelan_52",
+        "age": 64,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-24"
+    },
+    {
+        "adherent_id": 276,
+        "pseudo": "manche_domino53",
+        "age": 1,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-01-10"
+    },
+    {
+        "adherent_id": 277,
+        "pseudo": "bluff_85",
+        "age": 52,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-06-02"
+    },
+    {
+        "adherent_id": 278,
+        "pseudo": "domino35",
+        "age": 40,
+        "ville": "bihorel",
+        "formule": "Individuel",
+        "date_adhesion": "2026-06-30"
+    },
+    {
+        "adherent_id": 279,
+        "pseudo": "domino_29",
+        "age": 18,
+        "ville": "mont-saint-aignan",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-06-25"
+    },
+    {
+        "adherent_id": 280,
+        "pseudo": "joker_60",
+        "age": 57,
+        "ville": "darnétal",
+        "formule": "Famille",
+        "date_adhesion": "2025-11-20"
+    },
+    {
+        "adherent_id": 281,
+        "pseudo": "plateau.82",
+        "age": 38,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-05-20"
+    },
+    {
+        "adherent_id": 282,
+        "pseudo": "tourpartie68",
+        "age": 32,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-05-05"
+    },
+    {
+        "adherent_id": 283,
+        "pseudo": "tour_4",
+        "age": 45,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-10-04"
+    },
+    {
+        "adherent_id": 284,
+        "pseudo": "brelanmanche51",
+        "age": 51,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-11"
+    },
+    {
+        "adherent_id": 285,
+        "pseudo": "bluff_bluff25",
+        "age": 62,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2026-08-31"
+    },
+    {
+        "adherent_id": 286,
+        "pseudo": "puzzle_87",
+        "age": 28,
+        "ville": "déville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-06-13"
+    },
+    {
+        "adherent_id": 287,
+        "pseudo": "domino13",
+        "age": 60,
+        "ville": "le petit-quevilly",
+        "formule": "Famille",
+        "date_adhesion": "2026-06-20"
+    },
+    {
+        "adherent_id": 288,
+        "pseudo": "de_meeple71",
+        "age": 61,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-12-01"
+    },
+    {
+        "adherent_id": 289,
+        "pseudo": "plateau_28",
+        "age": 20,
+        "ville": "mont-saint-aignan",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-06"
+    },
+    {
+        "adherent_id": 290,
+        "pseudo": "atout_bluff20",
+        "age": 42,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-05-30"
+    },
+    {
+        "adherent_id": 291,
+        "pseudo": "de_86",
+        "age": 43,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2026-03-01"
+    },
+    {
+        "adherent_id": 292,
+        "pseudo": "jeton5",
+        "age": 33,
+        "ville": "bois-guillaume",
+        "formule": "Individuel",
+        "date_adhesion": "2025-08-23"
+    },
+    {
+        "adherent_id": 293,
+        "pseudo": "plateau.tour91",
+        "age": 20,
+        "ville": "darnétal",
+        "formule": "Individuel",
+        "date_adhesion": "2026-03-02"
+    },
+    {
+        "adherent_id": 294,
+        "pseudo": "dominopartie4",
+        "age": 21,
+        "ville": "déville-lès-rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-01-24"
+    },
+    {
+        "adherent_id": 295,
+        "pseudo": "joker_29",
+        "age": 31,
+        "ville": "sotteville-lès-rouen",
+        "formule": "Famille",
+        "date_adhesion": "2026-08-21"
+    },
+    {
+        "adherent_id": 296,
+        "pseudo": "domino15",
+        "age": 18,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2026-10-23"
+    },
+    {
+        "adherent_id": 297,
+        "pseudo": "partie45",
+        "age": 24,
+        "ville": "bihorel",
+        "formule": "Famille",
+        "date_adhesion": "2026-06-07"
+    },
+    {
+        "adherent_id": 298,
+        "pseudo": "manchetour83",
+        "age": 39,
+        "ville": "rouen",
+        "formule": "Individuel",
+        "date_adhesion": "2025-08-10"
+    },
+    {
+        "adherent_id": 299,
+        "pseudo": "brelan_83",
+        "age": 32,
+        "ville": "rouen",
+        "formule": "Famille",
+        "date_adhesion": "2025-09-19"
+    },
+    {
+        "adherent_id": 300,
+        "pseudo": "manche_13",
+        "age": 1,
+        "ville": "rouen",
+        "formule": "Étudiant",
+        "date_adhesion": "2025-12-26"
+    }
+]
