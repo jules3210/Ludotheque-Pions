@@ -280,7 +280,7 @@ def clean_reference(raw_id, valid_ids, rule, actions):
     return None
 
 
-def clean_jeu_id(raw_id, duplicate_games, actions):
+def clean_jeu_id(raw_id, valid_game_ids, duplicate_games, actions):
     id_text = str(raw_id or "").strip()
 
     if not id_text.isdigit():
@@ -290,8 +290,12 @@ def clean_jeu_id(raw_id, duplicate_games, actions):
     game_id = int(id_text)
 
     if game_id in duplicate_games:
+        game_id = duplicate_games[game_id]
         actions.append("jeu_id moved to kept game")
-        return duplicate_games[game_id]
+
+    if game_id not in valid_game_ids:
+        actions.append("jeu_id unknown game")
+        return None
 
     return game_id
 
@@ -352,7 +356,8 @@ def clean_note(raw_note, actions):
     return ""
 
 
-def cleaning_emprunts(path, member_ids, duplicate_games):
+
+def cleaning_emprunts(path, member_ids, valid_game_ids, duplicate_games):
     loans = read_csv(path)
     actions = []
     cleaned_loans = []
@@ -390,11 +395,16 @@ def cleaning_emprunts(path, member_ids, duplicate_games):
             loan.get("emprunt_id"), ids_seen, next_id, actions
         )
         loan["adherent_id"] = member_id
+
         loan["jeu_id"] = clean_jeu_id(
-            loan.get("jeu_id"), duplicate_games, actions
+            loan.get("jeu_id"),
+            valid_game_ids,
+            duplicate_games,
+            actions
         )
 
         date_emprunt_valide = parse_date(loan.get("date_emprunt")) is not None
+
         loan["date_emprunt"] = clean_date_emprunt(
             loan.get("date_emprunt"), actions
         )
@@ -417,15 +427,20 @@ def cleaning_emprunts(path, member_ids, duplicate_games):
         cleaned_loans.append(loan)
 
     os.makedirs("data/clean", exist_ok=True)
+
     with open("data/clean/emprunts.json", "w", encoding="utf-8") as file:
         json.dump(cleaned_loans, file, ensure_ascii=False, indent=4)
 
     return Counter(actions)
 
 
+
 # ---------- Lancement des nettoyages ----------
 
 jeux_nettoyes, actions_jeux = cleaning_jeux("data/raw/jeux.csv")
+valid_game_ids = {
+    int(jeu["jeu_id"]) for jeu in jeux_nettoyes
+}
 print("Nettoyage des jeux :", actions_jeux)
 
 adherents_nettoyes, actions_adherents = cleaning_adherents(
@@ -445,6 +460,27 @@ duplicate_games = {}
 actions_emprunts = cleaning_emprunts(
     "data/raw/emprunts.csv",
     member_ids,
+    valid_game_ids,
     duplicate_games,
 )
+
+from loading import read_csv
+
+jeux_bruts = read_csv("data/raw/jeux.csv")
+emprunts_bruts = read_csv("data/raw/emprunts.csv")
+
+ids_jeux = {
+    str(j["jeu_id"]).strip()
+    for j in jeux_bruts
+    if str(j["jeu_id"]).strip().isdigit()
+}
+
+ids_emprunts = {
+    str(e["jeu_id"]).strip()
+    for e in emprunts_bruts
+    if str(e["jeu_id"]).strip().isdigit()
+}
+
+print(sorted(ids_emprunts - ids_jeux, key=int))
+
 print("Nettoyage des emprunts :", actions_emprunts)

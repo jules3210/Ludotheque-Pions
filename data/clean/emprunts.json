@@ -834,7 +834,7 @@
     {
         "emprunt_id": 105,
         "adherent_id": 83,
-        "jeu_id": 173,
+        "jeu_id": null,
         "date_emprunt": "2025-11-09",
         "date_retour": "2025-11-28",
         "note": ""
@@ -1714,7 +1714,7 @@
     {
         "emprunt_id": 215,
         "adherent_id": 140,
-        "jeu_id": 153,
+        "jeu_id": null,
         "date_emprunt": "2025-12-22",
         "date_retour": "2026-01-16",
         "note": 3
@@ -2314,7 +2314,7 @@
     {
         "emprunt_id": 290,
         "adherent_id": 55,
-        "jeu_id": 163,
+        "jeu_id": null,
         "date_emprunt": "2026-01-13",
         "date_retour": "2026-01-30",
         "note": ""
@@ -7322,7 +7322,7 @@
     {
         "emprunt_id": 912,
         "adherent_id": 31,
-        "jeu_id": 160,
+        "jeu_id": null,
         "date_emprunt": "2026-05-04",
         "date_retour": "2026-05-09",
         "note": ""
@@ -7810,7 +7810,7 @@
     {
         "emprunt_id": 974,
         "adherent_id": 187,
-        "jeu_id": 173,
+        "jeu_id": null,
         "date_emprunt": "2026-05-12",
         "date_retour": "2026-05-26",
         "note": ""
@@ -7826,7 +7826,7 @@
     {
         "emprunt_id": 976,
         "adherent_id": 233,
-        "jeu_id": 174,
+        "jeu_id": null,
         "date_emprunt": "2026-05-12",
         "date_retour": "2026-05-23",
         "note": ""
@@ -8226,7 +8226,7 @@
     {
         "emprunt_id": 1027,
         "adherent_id": 249,
-        "jeu_id": 172,
+        "jeu_id": null,
         "date_emprunt": "2026-05-21",
         "date_retour": "2026-07-07",
         "note": ""
@@ -9010,7 +9010,7 @@
     {
         "emprunt_id": 1124,
         "adherent_id": 276,
-        "jeu_id": 157,
+        "jeu_id": null,
         "date_emprunt": "2026-06-02",
         "date_retour": "2026-07-07",
         "note": 4
@@ -9106,7 +9106,7 @@
     {
         "emprunt_id": 1136,
         "adherent_id": 261,
-        "jeu_id": 171,
+        "jeu_id": null,
         "date_emprunt": "2026-06-04",
         "date_retour": "2026-06-15",
         "note": 3
@@ -9394,7 +9394,7 @@
     {
         "emprunt_id": 1172,
         "adherent_id": 160,
-        "jeu_id": 171,
+        "jeu_id": null,
         "date_emprunt": "2026-06-09",
         "date_retour": "2026-07-15",
         "note": 4
@@ -9682,7 +9682,7 @@
     {
         "emprunt_id": 1208,
         "adherent_id": 101,
-        "jeu_id": 153,
+        "jeu_id": null,
         "date_emprunt": "2026-06-13",
         "date_retour": "2026-07-01",
         "note": 2
@@ -10410,7 +10410,7 @@
     {
         "emprunt_id": 1299,
         "adherent_id": 157,
-        "jeu_id": 173,
+        "jeu_id": null,
         "date_emprunt": "2026-06-23",
         "date_retour": "2026-07-07",
         "note": 4
@@ -10714,7 +10714,7 @@
     {
         "emprunt_id": 1525,
         "adherent_id": 277,
-        "jeu_id": 160,
+        "jeu_id": null,
         "date_emprunt": "2026-07-16",
         "date_retour": "2026-07-28",
         "note": 1
@@ -11106,7 +11106,7 @@
     {
         "emprunt_id": 1385,
         "adherent_id": 236,
-        "jeu_id": 174,
+        "jeu_id": null,
         "date_emprunt": "2026-07-03",
         "date_retour": "2026-07-12",
         "note": ""
@@ -11330,7 +11330,7 @@
     {
         "emprunt_id": 1413,
         "adherent_id": 292,
-        "jeu_id": 159,
+        "jeu_id": null,
         "date_emprunt": "2026-07-06",
         "date_retour": "2026-07-16",
         "note": 4
@@ -11778,7 +11778,7 @@
     {
         "emprunt_id": 1469,
         "adherent_id": 77,
-        "jeu_id": 156,
+        "jeu_id": null,
         "date_emprunt": "2026-07-11",
         "date_retour": "2026-07-28",
         "note": 3
@@ -12850,7 +12850,7 @@
     {
         "emprunt_id": 1604,
         "adherent_id": 85,
-        "jeu_id": 167,
+        "jeu_id": null,
         "date_emprunt": "2026-07-24",
         "date_retour": "2026-08-02",
         "note": ""
@@ -14626,7 +14626,7 @@
     {
         "emprunt_id": 1827,
         "adherent_id": 77,
-        "jeu_id": 157,
+        "jeu_id": null,
         "date_emprunt": "2026-08-15",
         "date_retour": "2026-09-02",
         "note": ""
@@ -14666,7 +14666,7 @@
     {
         "emprunt_id": 1832,
         "adherent_id": 210,
-        "jeu_id": 150,
+        "jeu_id": null,
         "date_emprunt": "2026-08-15",
         "date_retour": "2026-08-21",
         "note": ""
@@ -16106,7 +16106,7 @@
     {
         "emprunt_id": 2012,
         "adherent_id": 278,
-        "jeu_id": 171,
+        "jeu_id": null,
         "date_emprunt": "2026-08-30",
         "date_retour": "2026-09-13",
         "note": 5
@@ -17010,7 +17010,7 @@
     {
         "emprunt_id": 2122,
         "adherent_id": 222,
-        "jeu_id": 155,
+        "jeu_id": null,
         "date_emprunt": "2026-09-08",
         "date_retour": "2026-09-24",
         "note": ""
@@ -19114,7 +19114,7 @@
     {
         "emprunt_id": 2386,
         "adherent_id": 81,
-        "jeu_id": 172,
+        "jeu_id": null,
         "date_emprunt": "2026-09-27",
         "date_retour": "2026-10-09",
         "note": 4
@@ -19346,7 +19346,7 @@
     {
         "emprunt_id": 2415,
         "adherent_id": 111,
-        "jeu_id": 174,
+        "jeu_id": null,
         "date_emprunt": "2026-09-29",
         "date_retour": "2026-10-11",
         "note": 5
@@ -21330,7 +21330,7 @@
     {
         "emprunt_id": 2666,
         "adherent_id": 155,
-        "jeu_id": 163,
+        "jeu_id": null,
         "date_emprunt": "2026-10-16",
         "date_retour": "2026-10-28",
         "note": ""
@@ -21410,7 +21410,7 @@
     {
         "emprunt_id": 2677,
         "adherent_id": 44,
-        "jeu_id": 171,
+        "jeu_id": null,
         "date_emprunt": "2026-10-17",
         "date_retour": "2026-10-25",
         "note": 5
@@ -23282,7 +23282,7 @@
     {
         "emprunt_id": 2913,
         "adherent_id": 143,
-        "jeu_id": 151,
+        "jeu_id": null,
         "date_emprunt": "2026-11-01",
         "date_retour": "2026-11-12",
         "note": 3
@@ -23346,7 +23346,7 @@
     {
         "emprunt_id": 2921,
         "adherent_id": 36,
-        "jeu_id": 156,
+        "jeu_id": null,
         "date_emprunt": "2026-11-02",
         "date_retour": "2026-11-14",
         "note": ""
@@ -26338,7 +26338,7 @@
     {
         "emprunt_id": 3300,
         "adherent_id": 261,
-        "jeu_id": 154,
+        "jeu_id": null,
         "date_emprunt": "2026-11-22",
         "date_retour": "",
         "note": ""
@@ -26690,7 +26690,7 @@
     {
         "emprunt_id": 3346,
         "adherent_id": 3,
-        "jeu_id": 169,
+        "jeu_id": null,
         "date_emprunt": "2026-11-25",
         "date_retour": "",
         "note": ""
@@ -26930,7 +26930,7 @@
     {
         "emprunt_id": 3377,
         "adherent_id": 92,
-        "jeu_id": 173,
+        "jeu_id": null,
         "date_emprunt": "2026-11-26",
         "date_retour": "",
         "note": ""
@@ -27482,7 +27482,7 @@
     {
         "emprunt_id": 3448,
         "adherent_id": 240,
-        "jeu_id": 164,
+        "jeu_id": null,
         "date_emprunt": "2026-11-29",
         "date_retour": "",
         "note": 3
