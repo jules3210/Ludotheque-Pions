@@ -3,8 +3,7 @@ from audit import audit_adherents
 from audit import audit_jeux
 from audit import audit_emprunts
 from cleaning import run_cleaning
-
-
+from recommendation import recommendation
 
 
 
@@ -47,8 +46,24 @@ while choix != "0":
 
         run_analyses()
 
+
     elif choix == "4":
-        print("Vous avez choisi la Recommandation de jeux")
+
+        print("\n========== RECOMMANDATION DE JEUX ==========")
+
+        game_name = input("Nom du jeu : ").strip()
+
+        result = recommendation(game_name)
+
+        if result:
+
+            print(
+                f"\nLes adhérents qui ont emprunté « {game_name} » ont aussi beaucoup emprunté :"
+            )
+
+            for rank, (name, count) in enumerate(result, 1):
+
+                print(f"{rank}. {name} ({count} emprunts)")
     elif choix == "5":
         print("Vous avez choisi la Génération d'un rapport")
     elif choix == "0":
