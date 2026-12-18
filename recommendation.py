@@ -1,38 +1,40 @@
 import json
+from collections import Counter
 
-def recommendation(name):
+DATA_DIR = "data/clean"
 
-    with open("data/clean/adherents.json", encoding="utf-8") as fichier:
-        adherents = json.load(fichier)
-    with open("data/clean/jeux.json", encoding="utf-8") as fichier:
-        jeux = json.load(fichier)
-    with open("data/clean/emprunts.json", encoding="utf-8") as fichier:
-        emprunts = json.load(fichier)
 
-    not_find = False
-    i = 0
-    for j in jeux:
-        i += 1
-        print(i)
-        print(f"{j["nom"]} / {name}")
-        if name == j["nom"]:
-            id = j["jeu_id"]
-            not_find = False
-        else:
-            not_find = True
-    if not_find:
-        print("aucun nom de jeu ne correspond")
+def load(filename, data_dir=DATA_DIR):
+    with open(f"{data_dir}/{filename}.json", encoding="utf-8") as file:
+        return json.load(file)
+
+
+def recommendation(name, data_dir=DATA_DIR, top=5):
+    games = load("jeux", data_dir)
+    loans = load("emprunts", data_dir)
+
+    game_ids = [int(g["jeu_id"]) for g in games if g["nom"].lower() == name.lower()]
+
+    if not game_ids:
+        print(f"No game matches the name '{name}'.")
         return False
 
-    emprunts_jeu = []
-    for e in emprunts:
+    members = [loan["adherent_id"] for loan in loans if loan["jeu_id"] in game_ids]
 
-        if id == e["jeu_id"]:
+    counter = Counter(
+        loan["jeu_id"]
+        for loan in loans
+        if loan["adherent_id"] in members and loan["jeu_id"] not in game_ids
+    )
 
-            emprunts_jeu.append(e)
-
-    print(emprunts_jeu)
-
+    names = {int(g["jeu_id"]): g["nom"] for g in games}
+    return [(names[game_id], count) for game_id, count in counter.most_common(top)]
 
 
-recommendation("Le donjon des ombres")
+if __name__ == "__main__":
+    for game_name in ["Le donjon des ombres", "LE DONJON DES OMBRES", "Unknown game"]:
+        print(f"\n--- {game_name}")
+        result = recommendation(game_name)
+        if result:
+            for rank, (game, count) in enumerate(result, 1):
+                print(f"{rank}. {game} ({count} loans)")
