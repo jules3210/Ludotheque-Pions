@@ -2,6 +2,7 @@ from datetime import datetime
 from loading import read_csv
 
 
+
 def audit_adherents(path):
     adherents = read_csv(path)
 
@@ -324,4 +325,5 @@ def audit_emprunts(path):
 
     return anomalies
 
-print(audit_adherents("data/raw/adherents.csv"))
+if __name__ == "__main__":
+    print(audit_adherents("data/raw/adherents.csv"))

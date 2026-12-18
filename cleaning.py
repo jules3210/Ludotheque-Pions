@@ -434,53 +434,57 @@ def cleaning_emprunts(path, member_ids, valid_game_ids, duplicate_games):
     return Counter(actions)
 
 
+def run_cleaning():
 
 # ---------- Lancement des nettoyages ----------
 
-jeux_nettoyes, actions_jeux = cleaning_jeux("data/raw/jeux.csv")
-valid_game_ids = {
+    jeux_nettoyes, actions_jeux = cleaning_jeux("data/raw/jeux.csv")
+    valid_game_ids = {
     int(jeu["jeu_id"]) for jeu in jeux_nettoyes
-}
-print("Nettoyage des jeux :", actions_jeux)
+    }
+    print("Nettoyage des jeux :", actions_jeux)
 
-adherents_nettoyes, actions_adherents = cleaning_adherents(
-    "data/raw/adherents.csv"
-)
-print("Nettoyage des adhérents :", actions_adherents)
+    adherents_nettoyes, actions_adherents = cleaning_adherents(
+     "data/raw/adherents.csv"
+    )
+    print("Nettoyage des adhérents :", actions_adherents)
 
-member_ids = {
-    member["adherent_id"]
-    for member in adherents_nettoyes
-}
+    member_ids = {
+        member["adherent_id"]
+        for member in adherents_nettoyes
+    }
 
 # To be filled in if you have a mapping between duplicate game IDs
 # and the game ID is retained. Example: {173: 12}
-duplicate_games = {}
+    duplicate_games = {}
 
-actions_emprunts = cleaning_emprunts(
-    "data/raw/emprunts.csv",
-    member_ids,
-    valid_game_ids,
-    duplicate_games,
-)
+    actions_emprunts = cleaning_emprunts(
+        "data/raw/emprunts.csv",
+        member_ids,
+        valid_game_ids,
+        duplicate_games,
+    )
 
-from loading import read_csv
+    from loading import read_csv
 
-jeux_bruts = read_csv("data/raw/jeux.csv")
-emprunts_bruts = read_csv("data/raw/emprunts.csv")
+    jeux_bruts = read_csv("data/raw/jeux.csv")
+    emprunts_bruts = read_csv("data/raw/emprunts.csv")
 
-ids_jeux = {
-    str(j["jeu_id"]).strip()
-    for j in jeux_bruts
-    if str(j["jeu_id"]).strip().isdigit()
-}
+    ids_jeux = {
+        str(j["jeu_id"]).strip()
+        for j in jeux_bruts
+        if str(j["jeu_id"]).strip().isdigit()
+    }
 
-ids_emprunts = {
-    str(e["jeu_id"]).strip()
-    for e in emprunts_bruts
-    if str(e["jeu_id"]).strip().isdigit()
-}
+    ids_emprunts = {
+        str(e["jeu_id"]).strip()
+        for e in emprunts_bruts
+        if str(e["jeu_id"]).strip().isdigit()
+    }
 
-print(sorted(ids_emprunts - ids_jeux, key=int))
+    print(sorted(ids_emprunts - ids_jeux, key=int))
 
-print("Nettoyage des emprunts :", actions_emprunts)
+    print("Nettoyage des emprunts :", actions_emprunts)
+
+if __name__ == "__main__":
+    run_cleaning()
